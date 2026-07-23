@@ -1,16 +1,3 @@
-"""
-N-Sum
-
-Given an array of integers, find all unique n-tuples that sum to a target
-value. Supports custom sum, comparison, and equality closures for advanced
-use cases with non-integer elements.
-
-Reference: https://leetcode.com/problems/4sum/
-
-Complexity:
-    Time:  O(n^(k-1)) where k is the tuple size
-    Space: O(n^(k-1)) for storing results
-"""
 
 from __future__ import annotations
 
@@ -44,18 +31,13 @@ def n_sum(
     """
 
     def _sum_closure_default(a: Any, b: Any) -> Any:
-        return a + b
+        pass
 
     def _compare_closure_default(num: Any, target: Any) -> int:
-        if num < target:
-            return -1
-        elif num > target:
-            return 1
-        else:
-            return 0
+        pass
 
     def _same_closure_default(a: Any, b: Any) -> bool:
-        return a == b
+        pass
 
     def _n_sum_inner(n: int, nums: list[Any], target: Any) -> list[list[Any]]:
         if n == 2:

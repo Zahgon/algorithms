@@ -1,13 +1,3 @@
-"""
-Path Between Two Vertices in a Directed Graph
-
-Determines whether there is a directed path from a source vertex to a
-target vertex using DFS.
-
-Complexity:
-    Time:  O(V + E)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 
@@ -15,7 +5,6 @@ from collections import defaultdict
 
 
 class Graph:
-    """A directed graph for reachability queries."""
 
     def __init__(self, vertex_count: int) -> None:
         """Create a graph with *vertex_count* vertices.
@@ -28,13 +17,7 @@ class Graph:
         self.has_path = False
 
     def add_edge(self, source: int, target: int) -> None:
-        """Add a directed edge.
-
-        Args:
-            source: Source vertex.
-            target: Target vertex.
-        """
-        self.graph[source].append(target)
+        pass
 
     def _dfs(self, source: int, target: int) -> None:
         """Run DFS to determine reachability.
@@ -63,19 +46,4 @@ class Graph:
                 self._dfs_util(visited, source, i)
 
     def is_reachable(self, source: int, target: int) -> bool:
-        """Return True if *target* is reachable from *source*.
-
-        Args:
-            source: Source vertex.
-            target: Target vertex.
-
-        Returns:
-            True if a directed path exists.
-
-        Examples:
-            >>> g = Graph(2); g.add_edge(0, 1); g.is_reachable(0, 1)
-            True
-        """
-        self.has_path = False
-        self._dfs(source, target)
-        return self.has_path
+        pass

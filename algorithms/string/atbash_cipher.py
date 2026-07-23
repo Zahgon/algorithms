@@ -1,15 +1,3 @@
-"""
-Atbash Cipher
-
-Atbash cipher maps each letter of the alphabet to its reverse.
-The first letter 'a' maps to 'z', 'b' maps to 'y', and so on.
-
-Reference: https://en.wikipedia.org/wiki/Atbash
-
-Complexity:
-    Time:  O(n) where n is the length of the input string
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

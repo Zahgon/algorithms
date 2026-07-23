@@ -1,15 +1,3 @@
-"""
-All-Pairs Shortest Path (Floyd-Warshall)
-
-Given an n*n adjacency matrix, computes the shortest path between every pair
-of vertices using the Floyd-Warshall algorithm.
-
-Reference: https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm
-
-Complexity:
-    Time:  O(V^3)
-    Space: O(V^2)
-"""
 
 from __future__ import annotations
 

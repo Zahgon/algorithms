@@ -1,15 +1,3 @@
-"""
-Limit Array Values
-
-Filter an array to include only elements within a specified minimum and
-maximum range (inclusive).
-
-Reference: https://en.wikipedia.org/wiki/Clipping_(signal_processing)
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

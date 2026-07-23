@@ -1,16 +1,3 @@
-"""
-Bitonic Sort
-
-Bitonic sort is a comparison-based sorting algorithm designed for parallel
-execution.  This implementation is sequential.  The input size must be a
-power of two.
-
-Reference: https://en.wikipedia.org/wiki/Bitonic_sorter
-
-Complexity:
-    Time:  O(n log^2 n) best / O(n log^2 n) average / O(n log^2 n) worst
-    Space: O(n log^2 n)
-"""
 
 from __future__ import annotations
 

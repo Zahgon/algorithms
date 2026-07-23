@@ -1,15 +1,3 @@
-"""
-Spiral Traversal
-
-Return all elements of an m x n matrix in spiral order, traversing
-right, down, left, and up repeatedly while shrinking the boundaries.
-
-Reference: https://leetcode.com/problems/spiral-matrix/
-
-Complexity:
-    Time:  O(m * n)
-    Space: O(m * n)
-"""
 
 from __future__ import annotations
 

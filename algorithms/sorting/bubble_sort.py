@@ -1,15 +1,3 @@
-"""
-Bubble Sort
-
-Bubble sort repeatedly steps through the list, compares adjacent elements
-and swaps them if they are in the wrong order.
-
-Reference: https://en.wikipedia.org/wiki/Bubble_sort
-
-Complexity:
-    Time:  O(n) best / O(n^2) average / O(n^2) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

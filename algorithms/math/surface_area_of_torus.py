@@ -1,15 +1,3 @@
-"""
-Surface Area of a Torus
-
-Calculate the surface area of a torus given its major and minor radii
-using the formula A = 4 * pi^2 * R * r.
-
-Reference: https://en.wikipedia.org/wiki/Torus
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

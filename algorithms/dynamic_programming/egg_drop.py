@@ -1,15 +1,3 @@
-"""
-Egg Drop Problem
-
-Given K eggs and a building with N floors, determine the minimum number
-of moves needed to find the critical floor F in the worst case.
-
-Reference: https://en.wikipedia.org/wiki/Dynamic_programming#Egg_dropping_puzzle
-
-Complexity:
-    Time:  O(n * k^2)
-    Space: O(n * k)
-"""
 
 from __future__ import annotations
 

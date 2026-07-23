@@ -1,15 +1,3 @@
-"""
-Pretty Print Tree
-
-Prints a dictionary-based tree structure in a human-readable format showing
-keys and their nested elements.
-
-Reference: https://en.wikipedia.org/wiki/Tree_(data_structure)
-
-Complexity:
-    Time:  O(n) where n is total number of elements
-    Space: O(1) additional space
-"""
 
 from __future__ import annotations
 

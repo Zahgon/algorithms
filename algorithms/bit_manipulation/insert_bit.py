@@ -1,14 +1,3 @@
-"""
-Insert Bit
-
-Insert one or more bits into an integer at a specific bit position.
-
-Reference: https://en.wikipedia.org/wiki/Bit_manipulation
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

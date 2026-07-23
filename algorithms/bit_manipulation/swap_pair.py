@@ -1,15 +1,3 @@
-"""
-Swap Pair
-
-Swap odd and even bits of an integer using bitmask operations. Bit 0 is
-swapped with bit 1, bit 2 with bit 3, and so on.
-
-Reference: https://en.wikipedia.org/wiki/Bit_manipulation
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

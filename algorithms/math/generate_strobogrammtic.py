@@ -1,15 +1,3 @@
-"""
-Generate Strobogrammatic Numbers
-
-A strobogrammatic number looks the same when rotated 180 degrees. Generate
-all strobogrammatic numbers of a given length or count them within a range.
-
-Reference: https://en.wikipedia.org/wiki/Strobogrammatic_number
-
-Complexity:
-    Time:  O(5^(n/2)) for generation
-    Space: O(5^(n/2))
-"""
 
 from __future__ import annotations
 

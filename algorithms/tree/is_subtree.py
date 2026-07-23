@@ -1,15 +1,3 @@
-"""
-Subtree Check
-
-Given two binary trees s and t, check whether t is a subtree of s. A subtree
-of s is a tree consisting of a node in s and all of its descendants.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(m * n) where m and n are sizes of the two trees
-    Space: O(m) due to BFS queue
-"""
 
 from __future__ import annotations
 

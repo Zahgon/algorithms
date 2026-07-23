@@ -1,15 +1,3 @@
-"""
-Last Occurrence
-
-Find the index of the last occurrence of a target value in a sorted array
-using binary search.
-
-Reference: https://en.wikipedia.org/wiki/Binary_search_algorithm
-
-Complexity:
-    Time:  O(1) best / O(log n) average / O(log n) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

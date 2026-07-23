@@ -1,15 +1,3 @@
-"""
-Sieve of Eratosthenes
-
-Generate all prime numbers less than n using an optimized sieve that skips
-even numbers.
-
-Reference: https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes
-
-Complexity:
-    Time:  O(n log log n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

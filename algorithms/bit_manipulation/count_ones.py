@@ -1,15 +1,3 @@
-"""
-Count Ones (Hamming Weight)
-
-Count the number of 1-bits in the binary representation of an unsigned
-integer using Brian Kernighan's algorithm.
-
-Reference: https://en.wikipedia.org/wiki/Hamming_weight
-
-Complexity:
-    Time:  O(k) where k is the number of set bits
-    Space: O(1) iterative / O(k) recursive (call stack)
-"""
 
 from __future__ import annotations
 

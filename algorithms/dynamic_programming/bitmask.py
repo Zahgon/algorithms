@@ -1,13 +1,3 @@
-"""Bitmask dynamic programming — Travelling Salesman Problem (TSP).
-
-Uses DP with bitmask to find the minimum-cost Hamiltonian cycle in a
-weighted graph. The state (visited_mask, current_city) encodes which
-cities have been visited and where we are now.
-
-Time: O(2^n * n^2).  Space: O(2^n * n).
-
-Inspired by PR #855 (AmandaStromdahl).
-"""
 
 from __future__ import annotations
 

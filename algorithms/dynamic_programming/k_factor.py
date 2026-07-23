@@ -1,16 +1,3 @@
-"""
-K-Factor of a String
-
-The K factor of a string is the number of times 'abba' appears as a
-substring. Given a length and a k_factor, count the number of strings of
-that length whose K factor equals k_factor.
-
-Reference: https://en.wikipedia.org/wiki/Dynamic_programming
-
-Complexity:
-    Time:  O(length^2)
-    Space: O(length^2)
-"""
 
 from __future__ import annotations
 

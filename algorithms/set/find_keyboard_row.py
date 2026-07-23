@@ -1,15 +1,3 @@
-"""
-Keyboard Row Filter
-
-Given a list of words, return the words that can be typed using letters from
-only one row of an American QWERTY keyboard.
-
-Reference: https://leetcode.com/problems/keyboard-row/description/
-
-Complexity:
-    Time:  O(n * m) where n is the number of words and m is average word length
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

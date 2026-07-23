@@ -1,15 +1,3 @@
-"""
-Judge Route Circle
-
-Given a sequence of robot moves (R, L, U, D), determine whether the robot
-returns to its starting position after completing all moves.
-
-Reference: https://leetcode.com/problems/robot-return-to-origin/
-
-Complexity:
-    Time:  O(n) where n is the number of moves
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

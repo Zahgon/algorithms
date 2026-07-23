@@ -1,16 +1,3 @@
-"""
-Is Consecutive
-
-Check whether a stack contains a sequence of consecutive integers
-starting from the bottom. Two approaches are provided: one using an
-auxiliary stack, and one using an auxiliary queue.
-
-Reference: https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

@@ -1,13 +1,3 @@
-"""
-Graph Traversal Algorithms
-
-Provides DFS and BFS traversal of a graph represented as an adjacency
-dictionary.
-
-Complexity:
-    Time:  O(V + E)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 

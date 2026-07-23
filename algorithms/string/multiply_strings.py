@@ -1,15 +1,3 @@
-"""
-Multiply Strings
-
-Given two non-negative integers represented as strings, return their product
-as a string without using built-in BigInteger or direct integer conversion.
-
-Reference: https://leetcode.com/problems/multiply-strings/
-
-Complexity:
-    Time:  O(m * n) where m, n are the lengths of the two numbers
-    Space: O(m + n)
-"""
 
 from __future__ import annotations
 

@@ -1,16 +1,3 @@
-"""
-Counting Sort
-
-Counting sort counts the occurrences of each value and uses cumulative
-counts to place each element in its correct position.  It supports
-negative integers by shifting values internally.
-
-Reference: https://en.wikipedia.org/wiki/Counting_sort
-
-Complexity:
-    Time:  O(n + k) best / O(n + k) average / O(n + k) worst
-    Space: O(n + k)   where k is the range of input values
-"""
 
 from __future__ import annotations
 
@@ -38,7 +25,6 @@ def counting_sort(array: list[int]) -> list[int]:
     for value in shifted:
         counts[value] += 1
 
-    # Build cumulative counts
     for i in range(1, max_value + 1):
         counts[i] += counts[i - 1]
 

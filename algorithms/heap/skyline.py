@@ -1,15 +1,3 @@
-"""
-Skyline Problem
-
-Given building triplets [left, right, height], compute the skyline
-contour as a list of key points using a heap-based sweep line approach.
-
-Reference: https://leetcode.com/problems/the-skyline-problem/
-
-Complexity:
-    Time:  O(n log n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

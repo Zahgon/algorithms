@@ -1,16 +1,3 @@
-"""
-Search Insert Position
-
-Given a sorted array and a target value, return the index if the target is
-found.  If not, return the index where it would be if it were inserted in
-order.
-
-Reference: https://en.wikipedia.org/wiki/Binary_search_algorithm
-
-Complexity:
-    Time:  O(1) best / O(log n) average / O(log n) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

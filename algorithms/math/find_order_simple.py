@@ -1,15 +1,3 @@
-"""
-Multiplicative Order
-
-Find the multiplicative order of a modulo n, which is the smallest positive
-integer k such that a^k = 1 (mod n). Requires gcd(a, n) = 1.
-
-Reference: https://en.wikipedia.org/wiki/Multiplicative_order
-
-Complexity:
-    Time:  O(n log n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Wiggle Sort
-
-Given an unsorted array, reorder it in-place such that
-nums[0] < nums[1] > nums[2] < nums[3] ...
-
-Reference: https://leetcode.com/problems/wiggle-sort/
-
-Complexity:
-    Time:  O(n) best / O(n) average / O(n) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

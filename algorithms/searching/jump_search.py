@@ -1,15 +1,3 @@
-"""
-Jump Search
-
-Search for a target value in a sorted array by jumping ahead in fixed-size
-blocks and then performing a linear search within the identified block.
-
-Reference: https://en.wikipedia.org/wiki/Jump_search
-
-Complexity:
-    Time:  O(1) best / O(sqrt n) average / O(sqrt n) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

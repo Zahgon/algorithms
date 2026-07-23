@@ -1,15 +1,3 @@
-"""
-Has Alternating Bits
-
-Check whether a positive integer has alternating bits, meaning no two
-adjacent bits share the same value.
-
-Reference: https://en.wikipedia.org/wiki/Bit_manipulation
-
-Complexity:
-    has_alternative_bit:      O(number of bits)
-    has_alternative_bit_fast: O(1)
-"""
 
 from __future__ import annotations
 

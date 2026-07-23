@@ -1,15 +1,3 @@
-"""
-Kahn's Algorithm (Topological Sort via BFS)
-
-Computes a topological ordering of a directed acyclic graph using an
-in-degree based BFS approach.
-
-Reference: https://en.wikipedia.org/wiki/Topological_sorting#Kahn's_algorithm
-
-Complexity:
-    Time:  O(V + E)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 
@@ -17,7 +5,6 @@ from collections import deque
 
 
 class Solution:
-    """Wrapper class for Kahn's topological sort."""
 
     def topological_sort(
         self, vertices: int, adj: list[list[int]]

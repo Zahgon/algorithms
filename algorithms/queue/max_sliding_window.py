@@ -1,16 +1,3 @@
-"""
-Max Sliding Window (Deque-based)
-
-Given an array and a window size k, find the maximum element in each
-sliding window using a monotonic deque that stores indices of elements
-in decreasing order of their values.
-
-Reference: https://leetcode.com/problems/sliding-window-maximum/
-
-Complexity:
-    Time:  O(n)
-    Space: O(k)
-"""
 
 from __future__ import annotations
 

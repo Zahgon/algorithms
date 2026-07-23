@@ -1,16 +1,3 @@
-"""
-Elias Gamma and Delta Coding
-
-Universal codes for encoding positive integers. Elias gamma code uses a unary
-prefix followed by a binary suffix. Elias delta code nests gamma coding for
-the length prefix. Both were developed by Peter Elias.
-
-Reference: https://en.wikipedia.org/wiki/Elias_gamma_coding
-
-Complexity:
-    Time:  O(log n) per encoded integer
-    Space: O(log n)
-"""
 
 from __future__ import annotations
 
@@ -44,15 +31,7 @@ def _binary(x: int, length: int = 1) -> str:
 
 
 def _unary(x: int) -> str:
-    """Return the unary representation of x.
-
-    Args:
-        x: A positive integer.
-
-    Returns:
-        A unary-coded string (x-1 ones followed by a zero).
-    """
-    return (x - 1) * "1" + "0"
+    pass
 
 
 def _elias_generic(

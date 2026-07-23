@@ -1,18 +1,3 @@
-"""
-We are asked to design an efficient data structure
-that allows us to add and search for words.
-The search can be a literal word or regular expression
-containing “.”, where “.” can be any letter.
-
-Example:
-addWord(“bad”)
-addWord(“dad”)
-addWord(“mad”)
-search(“pad”) -> false
-search(“bad”) -> true
-search(“.ad”) -> true
-search(“b..”) -> true
-"""
 
 import collections
 
@@ -29,19 +14,13 @@ class WordDictionary:
         self.root = TrieNode("")
 
     def add_word(self, word):
-        cur = self.root
-        for letter in word:
-            if letter not in cur.children:
-                cur.children[letter] = TrieNode(letter)
-            cur = cur.children[letter]
-        cur.is_terminal = True
+        pass
 
     def search(self, word, node=None):
         cur = node
         if not cur:
             cur = self.root
         for i, letter in enumerate(word):
-            # if dot
             if letter == ".":
                 if i == len(word) - 1:  # if last character
                     return any(
@@ -52,7 +31,6 @@ class WordDictionary:
                     self.search(word[i + 1 :], child)
                     for child in cur.children.itervalues()
                 )
-            # if letter
             if letter not in cur.children:
                 return False
             cur = cur.children[letter]
@@ -64,8 +42,7 @@ class WordDictionary2:
         self.word_dict = collections.defaultdict(list)
 
     def add_word(self, word):
-        if word:
-            self.word_dict[len(word)].append(word)
+        pass
 
     def search(self, word):
         if not word:
@@ -73,7 +50,6 @@ class WordDictionary2:
         if "." not in word:
             return word in self.word_dict[len(word)]
         for v in self.word_dict[len(word)]:
-            # match xx.xx.x with yyyyyyy
             for i, ch in enumerate(word):
                 if ch != v[i] and ch != ".":
                     break

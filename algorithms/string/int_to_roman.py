@@ -1,15 +1,3 @@
-"""
-Integer to Roman Numeral
-
-Given an integer, convert it to a Roman numeral string. Input is guaranteed
-to be within the range from 1 to 3999.
-
-Reference: https://en.wikipedia.org/wiki/Roman_numerals
-
-Complexity:
-    Time:  O(1) since the input range is bounded
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,14 +1,3 @@
-"""
-Invert Binary Tree
-
-Inverts a binary tree by swapping the left and right children of every node.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(n)
-    Space: O(n) due to recursion stack
-"""
 
 from __future__ import annotations
 

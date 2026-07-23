@@ -1,11 +1,3 @@
-"""Geometric mean — the nth root of the product of n numbers.
-
-The geometric mean is useful for data that grows exponentially
-(like investment returns, population growth, etc.) and for
-finding the central tendency when dealing with ratios or rates.
-
-Formula: GM = (x₁ × x₂ × ... × xₙ)^(1/n)
-"""
 
 from __future__ import annotations
 

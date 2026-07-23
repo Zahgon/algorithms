@@ -1,15 +1,3 @@
-"""
-Euler's Totient Function
-
-Compute Euler's totient function phi(n), which counts the number of integers
-from 1 to n inclusive that are coprime to n.
-
-Reference: https://en.wikipedia.org/wiki/Euler%27s_totient_function
-
-Complexity:
-    Time:  O(sqrt(n))
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

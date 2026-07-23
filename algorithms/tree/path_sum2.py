@@ -1,15 +1,3 @@
-"""
-Path Sum II
-
-Given a binary tree and a target sum, find all root-to-leaf paths where each
-path's sum equals the given sum. Provides recursive, DFS, and BFS solutions.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

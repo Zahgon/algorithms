@@ -1,16 +1,3 @@
-"""
-Text Justification
-
-Given an array of words and a max width, format the text such that each line
-has exactly max_width characters and is fully justified. Extra spaces are
-distributed as evenly as possible with left slots getting more.
-
-Reference: https://leetcode.com/problems/text-justification/
-
-Complexity:
-    Time:  O(n) where n is the total number of characters
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

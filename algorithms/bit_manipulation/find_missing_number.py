@@ -1,16 +1,3 @@
-"""
-Find Missing Number
-
-Given a sequence of unique integers in the range [0..n] with one value
-missing, find and return that missing number. Two approaches are provided:
-XOR-based and summation-based.
-
-Reference: https://en.wikipedia.org/wiki/Exclusive_or
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

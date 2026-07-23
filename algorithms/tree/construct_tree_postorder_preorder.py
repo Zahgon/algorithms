@@ -1,16 +1,3 @@
-"""
-Construct Tree from Preorder and Postorder Traversal
-
-Given preorder and postorder traversals of a full binary tree, construct the
-tree and return its inorder traversal. A full binary tree has either zero or
-two children per node.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree#Types_of_binary_trees
-
-Complexity:
-    Time:  O(n^2) due to linear search in postorder array
-    Space: O(n) for the constructed tree
-"""
 
 from __future__ import annotations
 

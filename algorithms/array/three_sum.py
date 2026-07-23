@@ -1,15 +1,3 @@
-"""
-Three Sum
-
-Given an array of integers, find all unique triplets that sum to zero
-using the two-pointer technique.
-
-Reference: https://leetcode.com/problems/3sum/
-
-Complexity:
-    Time:  O(n^2)
-    Space: O(n) for the result set
-"""
 
 from __future__ import annotations
 

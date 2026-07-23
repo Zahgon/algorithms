@@ -1,15 +1,3 @@
-"""
-Remove Range from Linked List
-
-Given a linked list and a start and end index, remove the elements at those
-indexes (inclusive) from the list.
-
-Reference: https://en.wikipedia.org/wiki/Linked_list
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

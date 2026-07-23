@@ -1,16 +1,3 @@
-"""
-Isomorphic Strings
-
-Determine if two strings are isomorphic. Two strings are isomorphic if
-characters in s can be mapped to characters in t while preserving order,
-with a one-to-one mapping.
-
-Reference: https://leetcode.com/problems/isomorphic-strings/description/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

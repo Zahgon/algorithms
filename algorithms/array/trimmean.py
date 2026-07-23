@@ -1,15 +1,3 @@
-"""
-Trimmed Mean
-
-Compute the mean of an array after discarding a given percentage of the
-highest and lowest values. Useful for robust averaging in scoring systems.
-
-Reference: https://en.wikipedia.org/wiki/Truncated_mean
-
-Complexity:
-    Time:  O(n log n) due to sorting
-    Space: O(n) for the trimmed copy
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-License Key Formatting
-
-Given a license key string and a group size k, reformat the key so that each
-group contains exactly k characters, separated by dashes.
-
-Reference: https://leetcode.com/problems/license-key-formatting/
-
-Complexity:
-    Time:  O(n) where n is the length of the key
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

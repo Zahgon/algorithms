@@ -1,16 +1,7 @@
-"""Manacher's algorithm — find the longest palindromic substring in O(n).
-
-Manacher's algorithm uses the symmetry of palindromes to avoid redundant
-comparisons, achieving linear time. It transforms the input to handle
-both odd- and even-length palindromes uniformly.
-
-Inspired by PR #931 (Simranstha045).
-"""
 
 
 def manacher(s: str) -> str:
     """Return the longest palindromic substring of *s* in O(n) time."""
-    # Transform "abc" -> "^#a#b#c#$" so every palindrome has odd length
     t = "^#" + "#".join(s) + "#$"
     n = len(t)
     p = [0] * n  # p[i] = radius of palindrome centred at i

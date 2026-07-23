@@ -1,15 +1,3 @@
-"""
-Summarize Ranges
-
-Given a sorted integer array without duplicates, return the summary of its
-ranges as a list of (start, end) tuples.
-
-Reference: https://leetcode.com/problems/summary-ranges/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n) for the result list
-"""
 
 from __future__ import annotations
 

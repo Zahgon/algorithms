@@ -1,15 +1,3 @@
-"""
-Make Sentence
-
-For a given string and dictionary, count how many sentences can be formed
-from the string such that all words are contained in the dictionary.
-
-Reference: https://en.wikipedia.org/wiki/Word_break_problem
-
-Complexity:
-    Time:  O(2^n) worst case due to recursive exploration
-    Space: O(n) recursion depth
-"""
 
 from __future__ import annotations
 

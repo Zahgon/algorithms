@@ -1,15 +1,3 @@
-"""
-Minimum Edit Distance (Delete Operation)
-
-Given two words, find the minimum number of steps required to make them the
-same, where each step deletes one character from either string.
-
-Reference: https://leetcode.com/problems/delete-operation-for-two-strings/
-
-Complexity:
-    Time:  O(2^n) for recursive LCS, O(m * n) for DP approach
-    Space: O(m * n) for DP table
-"""
 
 from __future__ import annotations
 

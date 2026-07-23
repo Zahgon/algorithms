@@ -6,7 +6,7 @@ class BSTIterator:
             root = root.left
 
     def has_next(self):
-        return bool(self.stack)
+        pass
 
     def next(self):
         node = self.stack.pop()

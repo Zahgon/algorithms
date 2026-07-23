@@ -1,16 +1,3 @@
-"""
-Remove Duplicates from Linked List
-
-Remove duplicate values from an unsorted linked list. Two approaches are
-provided: hash-set-based (O(n) time, O(n) space) and runner technique
-(O(n^2) time, O(1) space).
-
-Reference: https://en.wikipedia.org/wiki/Linked_list
-
-Complexity (hash set):
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

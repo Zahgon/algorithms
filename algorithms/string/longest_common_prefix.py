@@ -1,15 +1,3 @@
-"""
-Longest Common Prefix
-
-Find the longest common prefix string amongst an array of strings.
-Three approaches: horizontal scanning, vertical scanning, and divide and conquer.
-
-Reference: https://leetcode.com/problems/longest-common-prefix/
-
-Complexity:
-    Time:  O(S) where S is the sum of all characters in all strings
-    Space: O(1) for iterative, O(m * log n) for divide and conquer
-"""
 
 from __future__ import annotations
 

@@ -1,19 +1,3 @@
-"""
-Delete Nth Occurrence
-
-Given a list and a number N, create a new list that contains each element
-of the original list at most N times, without reordering.
-
-Reference: https://www.geeksforgeeks.org/remove-duplicates-from-an-array/
-
-Complexity:
-    delete_nth_naive:
-        Time:  O(n^2) due to list.count()
-        Space: O(n)
-    delete_nth:
-        Time:  O(n)
-        Space: O(n)
-"""
 
 from __future__ import annotations
 

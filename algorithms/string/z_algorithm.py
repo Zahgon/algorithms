@@ -1,12 +1,3 @@
-"""Z-algorithm — linear-time pattern matching via the Z-array.
-
-The Z-array for a string S stores at Z[i] the length of the longest
-substring starting at S[i] that is also a prefix of S. By concatenating
-pattern + '$' + text, occurrences of the pattern correspond to positions
-where Z[i] == len(pattern).
-
-Inspired by PR #930 (Simranstha045).
-"""
 
 from __future__ import annotations
 

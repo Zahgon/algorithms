@@ -1,15 +1,3 @@
-"""
-Sum of Sub-Squares
-
-Given a square matrix of size n x n and an integer k, compute the sum
-of all k x k sub-squares and return the results as a matrix.
-
-Reference: https://www.geeksforgeeks.org/given-n-x-n-square-matrix-find-sum-sub-squares-size-k-x-k/
-
-Complexity:
-    Time:  O(n^2 * k^2)
-    Space: O((n - k + 1)^2)
-"""
 
 from __future__ import annotations
 

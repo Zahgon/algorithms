@@ -1,27 +1,8 @@
-"""
-Separate Chaining Hash Table
-
-Hash table implementation using separate chaining (linked lists) for
-collision resolution.
-
-Reference: https://en.wikipedia.org/wiki/Hash_table#Separate_chaining
-
-Complexity:
-    Time:  O(1) average for put/get/del, O(n) worst case
-    Space: O(n)
-"""
 
 from __future__ import annotations
 
 
 class _Node:
-    """Internal linked list node for chaining.
-
-    Args:
-        key: The key stored in this node.
-        value: The value stored in this node.
-        next_node: Reference to the next node in the chain.
-    """
 
     def __init__(
         self,
@@ -35,19 +16,6 @@ class _Node:
 
 
 class SeparateChainingHashTable:
-    """Hash table using separate chaining for collision resolution.
-
-    Examples:
-        >>> table = SeparateChainingHashTable()
-        >>> table.put('hello', 'world')
-        >>> len(table)
-        1
-        >>> table.get('hello')
-        'world'
-        >>> del table['hello']
-        >>> table.get('hello') is None
-        True
-    """
 
     _empty = None
 
@@ -99,34 +67,10 @@ class SeparateChainingHashTable:
         return None
 
     def del_(self, key: object) -> None:
-        """Delete a key-value pair.
-
-        Args:
-            key: The key to delete.
-        """
-        hash_ = self.hash(key)
-        node_ = self._table[hash_]
-        previous_node = None
-        while node_ is not None:
-            if node_.key == key:
-                if previous_node is None:
-                    self._table[hash_] = node_.next
-                else:
-                    previous_node.next = node_.next
-                self._len -= 1
-            previous_node = node_
-            node_ = node_.next
+        pass
 
     def hash(self, key: object) -> int:
-        """Compute the bucket index for a key.
-
-        Args:
-            key: The key to hash.
-
-        Returns:
-            Bucket index.
-        """
-        return hash(key) % self.size
+        pass
 
     def __len__(self) -> int:
         return self._len

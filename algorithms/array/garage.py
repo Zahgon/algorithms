@@ -1,16 +1,3 @@
-"""
-Garage Parking Rearrangement
-
-There is a parking lot with only one empty spot (represented by 0). Given the
-initial and final states, find the minimum number of moves to rearrange the lot.
-Each move swaps a car into the empty spot.
-
-Reference: https://en.wikipedia.org/wiki/15_puzzle
-
-Complexity:
-    Time:  O(n^2) worst case
-    Space: O(n) for storing the sequence
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Coin Change (Number of Ways)
-
-Given a value and a set of coin denominations, count how many distinct
-combinations of coins sum to the given value.
-
-Reference: https://leetcode.com/problems/coin-change-ii/
-
-Complexity:
-    Time:  O(n * m)  where n is the value and m is the number of coins
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

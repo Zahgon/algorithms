@@ -1,15 +1,3 @@
-"""
-Binary Tree Paths
-
-Given a binary tree, return all root-to-leaf paths as a list of strings
-in the format "root->...->leaf".
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree#Combinatorics
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

@@ -1,16 +1,3 @@
-"""
-K Closest Points to Origin
-
-Given a list of points, find the k closest to the origin using a max
-heap of size k. For each subsequent point, replace the heap root if
-the new point is closer.
-
-Reference: https://leetcode.com/problems/k-closest-points-to-origin/
-
-Complexity:
-    Time:  O(k + (n - k) log k)
-    Space: O(k)
-"""
 
 from __future__ import annotations
 

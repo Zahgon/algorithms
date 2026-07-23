@@ -1,9 +1,3 @@
-"""
-Implement a trie with insert, search, and startsWith methods.
-
-Note:
-You may assume that all inputs are consist of lowercase letters a-z.
-"""
 
 import collections
 
@@ -33,9 +27,4 @@ class Trie:
         return current.is_word
 
     def starts_with(self, prefix):
-        current = self.root
-        for letter in prefix:
-            current = current.children.get(letter)
-            if current is None:
-                return False
-        return True
+        pass

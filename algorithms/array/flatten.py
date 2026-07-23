@@ -1,15 +1,3 @@
-"""
-Flatten Arrays
-
-Given an array that may contain nested arrays, produce a single
-flat resultant array.
-
-Reference: https://en.wikipedia.org/wiki/Flatten_(higher-order_function)
-
-Complexity:
-    Time:  O(n) where n is the total number of elements
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

@@ -1,21 +1,8 @@
-"""
-Minimum Spanning Tree (Kruskal's Algorithm)
-
-Finds the MST of an undirected graph using Kruskal's algorithm with a
-disjoint-set (union-find) data structure.
-
-Reference: https://en.wikipedia.org/wiki/Kruskal%27s_algorithm
-
-Complexity:
-    Time:  O(E log E)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 
 
 class Edge:
-    """An edge of an undirected weighted graph."""
 
     def __init__(self, source: int, target: int, weight: int) -> None:
         self.source = source
@@ -24,7 +11,6 @@ class Edge:
 
 
 class DisjointSet:
-    """Union-Find data structure with path compression and union by size."""
 
     def __init__(self, size: int) -> None:
         """Create *size* singleton sets.

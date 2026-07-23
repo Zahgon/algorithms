@@ -1,13 +1,3 @@
-"""Edmonds' blossom algorithm — maximum cardinality matching.
-
-Finds a maximum matching in a general (non-bipartite) undirected graph.
-The algorithm handles odd-length cycles ("blossoms") by contracting them
-and recursing.
-
-Time: O(V^2 * E).
-
-Inspired by PR #826 (abhishekiitm).
-"""
 
 from __future__ import annotations
 
@@ -39,7 +29,6 @@ def max_matching(n: int, edges: list[tuple[int, int]]) -> list[tuple[int, int]]:
         for start in range(n):
             if match[start] != -1:
                 continue
-            # BFS from this free vertex
             queue: deque[int] = deque([start])
             visited[start] = True
             found = False
@@ -49,7 +38,6 @@ def max_matching(n: int, edges: list[tuple[int, int]]) -> list[tuple[int, int]]:
                     if visited[v] or v == match[u]:
                         continue
                     if match[v] == -1 and v != start:
-                        # Augmenting path found — trace back and flip
                         _augment(parent, match, u, v)
                         return True
                     if match[v] != -1:

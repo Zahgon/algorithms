@@ -1,15 +1,3 @@
-"""
-Prim's Minimum Spanning Tree
-
-Computes the weight of a minimum spanning tree for a connected weighted
-undirected graph using a priority queue.
-
-Reference: https://en.wikipedia.org/wiki/Prim%27s_algorithm
-
-Complexity:
-    Time:  O(E log V)
-    Space: O(V + E)
-"""
 
 from __future__ import annotations
 

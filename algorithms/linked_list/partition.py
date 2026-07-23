@@ -1,15 +1,3 @@
-"""
-Partition Linked List
-
-Partition a linked list around a value x so that all nodes with values less
-than x come before nodes with values greater than or equal to x.
-
-Reference: https://leetcode.com/problems/partition-list/
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

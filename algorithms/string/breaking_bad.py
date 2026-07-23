@@ -1,16 +1,3 @@
-"""
-Breaking Bad Symbol Matching
-
-Given an array of words and an array of symbols, display each word with its
-matched symbol surrounded by square brackets. If a word matches more than one
-symbol, choose the one with the longest length.
-
-Reference: https://en.wikipedia.org/wiki/Trie
-
-Complexity:
-    Time:  O(n * m) for brute force, O(n * k) for trie-based approach
-    Space: O(n * m) for storing results
-"""
 
 from __future__ import annotations
 
@@ -70,7 +57,6 @@ def match_symbol_1(words: list[str], symbols: list[str]) -> list[str]:
 
 
 class _TrieNode:
-    """Internal trie node for the bracket function."""
 
     def __init__(self) -> None:
         self.children: dict[str, _TrieNode] = {}

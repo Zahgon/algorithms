@@ -1,15 +1,3 @@
-"""
-Same Tree
-
-Given two binary trees, check if they are structurally identical and the
-nodes have the same values.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(min(n, m)) where n and m are sizes of the trees
-    Space: O(min(h1, h2)) where h1 and h2 are the heights
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Subsets via Bit Manipulation
-
-Generate all possible subsets of a set of distinct integers using bitmask
-enumeration. Each integer from 0 to 2^n - 1 represents a unique subset.
-
-Reference: https://en.wikipedia.org/wiki/Power_set
-
-Complexity:
-    Time:  O(n * 2^n)
-    Space: O(n * 2^n)
-"""
 
 from __future__ import annotations
 

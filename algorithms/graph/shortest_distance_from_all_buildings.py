@@ -1,15 +1,3 @@
-"""
-Shortest Distance from All Buildings
-
-Given a 2D grid with buildings (1), empty land (0) and obstacles (2), find
-the empty land with the smallest total distance to all buildings.
-
-Reference: https://leetcode.com/problems/shortest-distance-from-all-buildings/
-
-Complexity:
-    Time:  O(B * M * N)  where B is the number of buildings
-    Space: O(M * N)
-"""
 
 from __future__ import annotations
 

@@ -1,16 +1,3 @@
-"""
-Word Search II
-
-Given a board of characters and a list of words, find all words that can
-be constructed from adjacent cells (horizontally or vertically). Each cell
-may only be used once per word. Uses a trie for efficient prefix matching.
-
-Reference: https://leetcode.com/problems/word-search-ii/
-
-Complexity:
-    Time:  O(M * N * 4^L) where M*N is board size, L is max word length
-    Space: O(W * L) for the trie, where W is number of words
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Reverse Linked List
-
-Reverse a singly linked list. Both iterative and recursive solutions are
-provided.
-
-Reference: https://leetcode.com/problems/reverse-linked-list/
-
-Complexity:
-    Time:  O(n)
-    Space: O(1) iterative, O(n) recursive
-"""
 
 from __future__ import annotations
 

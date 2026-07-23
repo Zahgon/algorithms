@@ -1,16 +1,3 @@
-"""
-Count Flips to Convert
-
-Determine the minimal number of bits you would need to flip to convert
-integer A to integer B. Uses XOR to find differing bits and Brian
-Kernighan's algorithm to count them.
-
-Reference: https://en.wikipedia.org/wiki/Hamming_distance
-
-Complexity:
-    Time:  O(k) where k is the number of differing bits
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Pigeonhole Sort
-
-Pigeonhole sort is suitable for sorting lists where the number of
-elements and the range of possible key values are approximately equal.
-
-Reference: https://en.wikipedia.org/wiki/Pigeonhole_sort
-
-Complexity:
-    Time:  O(n + range) best / O(n + range) average / O(n + range) worst
-    Space: O(range)
-"""
 
 from __future__ import annotations
 

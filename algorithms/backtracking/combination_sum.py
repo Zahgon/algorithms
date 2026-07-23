@@ -1,16 +1,3 @@
-"""
-Combination Sum
-
-Given a set of candidate numbers (without duplicates) and a target number,
-find all unique combinations where the candidate numbers sum to the target.
-The same number may be chosen an unlimited number of times.
-
-Reference: https://leetcode.com/problems/combination-sum/
-
-Complexity:
-    Time:  O(n^(T/M)) where T is target, M is minimum candidate
-    Space: O(T/M) recursion depth
-"""
 
 from __future__ import annotations
 

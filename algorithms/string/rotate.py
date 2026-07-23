@@ -1,15 +1,3 @@
-"""
-Rotate String
-
-Given a string and an integer k, return the string rotated by k positions
-to the left. Two approaches are provided.
-
-Reference: https://en.wikipedia.org/wiki/Circular_shift
-
-Complexity:
-    Time:  O(n) where n is the length of the string
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

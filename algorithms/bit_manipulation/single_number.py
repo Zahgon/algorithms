@@ -1,15 +1,3 @@
-"""
-Single Number
-
-Given an array of integers where every element appears twice except for
-one, find the unique element using XOR.
-
-Reference: https://en.wikipedia.org/wiki/Exclusive_or
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

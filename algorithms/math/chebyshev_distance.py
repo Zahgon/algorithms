@@ -1,9 +1,3 @@
-"""Chebyshev distance — L-infinity distance between two points.
-
-Also known as chessboard distance, it is the maximum absolute difference
-across coordinates. In chess, it is the minimum number of moves a king
-needs to travel between two squares.
-"""
 
 from __future__ import annotations
 

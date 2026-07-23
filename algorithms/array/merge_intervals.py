@@ -1,26 +1,8 @@
-"""
-Merge Intervals
-
-Given a collection of intervals, merge all overlapping intervals into a
-consolidated set.
-
-Reference: https://en.wikipedia.org/wiki/Interval_(mathematics)
-
-Complexity:
-    Time:  O(n log n) due to sorting
-    Space: O(n)
-"""
 
 from __future__ import annotations
 
 
 class Interval:
-    """A numeric interval [start, end) with merge and comparison support.
-
-    Args:
-        start: Lower bound of the interval.
-        end: Upper bound of the interval.
-    """
 
     def __init__(self, start: int = 0, end: int = 0) -> None:
         self.start = start
@@ -49,53 +31,15 @@ class Interval:
         return self.start == other.start and self.end == other.end
 
     def as_list(self) -> list[int]:
-        """Return interval as a list of integers.
-
-        Returns:
-            List of integers in the interval range.
-        """
-        return list(self)
+        pass
 
     @staticmethod
     def merge(intervals: list[Interval]) -> list[Interval]:
-        """Merge overlapping intervals into a consolidated list.
-
-        Args:
-            intervals: List of Interval objects to merge.
-
-        Returns:
-            List of merged, non-overlapping Interval objects.
-
-        Examples:
-            >>> Interval.merge([Interval(1, 3), Interval(2, 6)])
-            [Interval (1, 6)]
-        """
-        out = []
-        for interval in sorted(intervals, key=lambda i: i.start):
-            if out and interval.start <= out[-1].end:
-                out[-1].end = max(out[-1].end, interval.end)
-            else:
-                out += (interval,)
-        return out
+        pass
 
     @staticmethod
     def print_intervals(intervals: list[Interval]) -> str:
-        """Format intervals as a string representation.
-
-        Args:
-            intervals: List of Interval objects to format.
-
-        Returns:
-            String representation of all intervals.
-
-        Examples:
-            >>> Interval.print_intervals([Interval(1, 3)])
-            'Interval (1, 3)'
-        """
-        result = []
-        for interval in intervals:
-            result.append(repr(interval))
-        return "".join(result)
+        pass
 
 
 def merge_intervals(intervals: list[list[int]]) -> list[list[int]] | None:

@@ -1,21 +1,8 @@
-"""
-Weighted Job Scheduling
-
-Given a set of jobs with start times, finish times, and profits, find
-the maximum profit subset such that no two jobs overlap.
-
-Reference: https://en.wikipedia.org/wiki/Job-shop_scheduling
-
-Complexity:
-    Time:  O(n^2)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 
 
 class Job:
-    """Represents a job with start time, finish time, and profit."""
 
     def __init__(self, start: int, finish: int, profit: int) -> None:
         self.start = start

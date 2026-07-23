@@ -1,15 +1,3 @@
-"""
-Is Sorted Linked List
-
-Given a linked list, determine whether the list is sorted in non-decreasing
-order. An empty list is considered sorted.
-
-Reference: https://en.wikipedia.org/wiki/Linked_list
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

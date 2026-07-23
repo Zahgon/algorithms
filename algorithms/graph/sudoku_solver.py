@@ -1,21 +1,8 @@
-"""
-Sudoku Solver (DFS / Backtracking)
-
-Solves a Sudoku puzzle using constraint propagation and depth-first search
-with backtracking, starting from the cell with the fewest possible values.
-
-Reference: https://leetcode.com/problems/sudoku-solver/
-
-Complexity:
-    Time:  O(9^(empty cells)) worst case
-    Space: O(N^2)
-"""
 
 from __future__ import annotations
 
 
 class Sudoku:
-    """A Sudoku board solver."""
 
     def __init__(
         self,
@@ -36,29 +23,7 @@ class Sudoku:
         self.val = self._possible_values()
 
     def _possible_values(self) -> dict[tuple[int, int], list[str]]:
-        """Compute possible values for each empty cell.
-
-        Returns:
-            Mapping from (row, col) to list of candidate digits.
-        """
-        a = "123456789"
-        d: dict[tuple[str, int] | tuple[int, int], list[str]] = {}
-        val: dict[tuple[int, int], list[str]] = {}
-        for i in range(self.row):
-            for j in range(self.col):
-                ele = self.board[i][j]
-                if ele != ".":
-                    d[("r", i)] = d.get(("r", i), []) + [ele]
-                    d[("c", j)] = d.get(("c", j), []) + [ele]
-                    d[(i // 3, j // 3)] = d.get((i // 3, j // 3), []) + [ele]
-                else:
-                    val[(i, j)] = []
-        for i, j in val:
-            inval = (
-                d.get(("r", i), []) + d.get(("c", j), []) + d.get((i / 3, j / 3), [])
-            )
-            val[(i, j)] = [n for n in a if n not in inval]
-        return val
+        pass
 
     def solve(self) -> bool:
         """Attempt to solve the board in place.

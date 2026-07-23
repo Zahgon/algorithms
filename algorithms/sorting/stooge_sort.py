@@ -1,16 +1,3 @@
-"""
-Stooge Sort
-
-Stooge sort is a recursive sorting algorithm notable for its unusually
-bad time complexity.  It works by recursively sorting the first 2/3, then
-the last 2/3, and then the first 2/3 again.
-
-Reference: https://en.wikipedia.org/wiki/Stooge_sort
-
-Complexity:
-    Time:  O(n^2.709) best / O(n^2.709) average / O(n^2.709) worst
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

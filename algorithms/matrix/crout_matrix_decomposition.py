@@ -1,17 +1,3 @@
-"""
-Crout Matrix Decomposition
-
-Decompose a matrix A into lower-triangular matrix L and upper-triangular
-matrix U such that L * U = A. L has non-zero elements only on and below
-the diagonal; U has non-zero elements only on and above the diagonal
-with ones on the diagonal.
-
-Reference: https://en.wikipedia.org/wiki/Crout_matrix_decomposition
-
-Complexity:
-    Time:  O(n^3)
-    Space: O(n^2)
-"""
 
 from __future__ import annotations
 

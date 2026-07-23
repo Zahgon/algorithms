@@ -1,15 +1,3 @@
-"""
-Modular Exponentiation
-
-Compute (base ^ exponent) % mod efficiently using binary exponentiation
-(repeated squaring).
-
-Reference: https://en.wikipedia.org/wiki/Modular_exponentiation
-
-Complexity:
-    Time:  O(log exponent)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

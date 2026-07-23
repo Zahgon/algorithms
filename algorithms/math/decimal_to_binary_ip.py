@@ -1,15 +1,3 @@
-"""
-Decimal to Binary IP Conversion
-
-Convert an IP address from dotted-decimal notation to its binary
-representation.
-
-Reference: https://en.wikipedia.org/wiki/IP_address
-
-Complexity:
-    Time:  O(1) (fixed 4 octets, 8 bits each)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

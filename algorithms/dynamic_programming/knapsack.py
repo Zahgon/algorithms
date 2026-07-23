@@ -1,21 +1,8 @@
-"""
-0/1 Knapsack Problem
-
-Given items with values and weights, and a knapsack capacity, find the
-maximum total value that fits in the knapsack.
-
-Reference: https://en.wikipedia.org/wiki/Knapsack_problem
-
-Complexity:
-    Time:  O(n * m)  where n is the number of items and m is the capacity
-    Space: O(m)
-"""
 
 from __future__ import annotations
 
 
 class Item:
-    """Represents an item with a value and weight."""
 
     def __init__(self, value: int, weight: int) -> None:
         self.value = value

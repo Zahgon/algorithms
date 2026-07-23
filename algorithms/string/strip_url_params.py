@@ -1,15 +1,3 @@
-"""
-Strip URL Parameters
-
-Remove duplicate query string parameters from a URL and optionally remove
-specified parameters. Three approaches of increasing Pythonic style.
-
-Reference: https://en.wikipedia.org/wiki/Query_string
-
-Complexity:
-    Time:  O(n) where n is the length of the URL
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

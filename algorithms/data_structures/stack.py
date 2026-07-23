@@ -1,15 +1,3 @@
-"""
-Stack Abstract Data Type
-
-Implementations of the stack ADT using both a fixed-size array and a
-linked list. Both support push, pop, peek, is_empty, len, iter, and str.
-
-Reference: https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
-
-Complexity:
-    Time:  O(1) for push/pop/peek (amortized for ArrayStack)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 
@@ -18,7 +6,6 @@ from collections.abc import Iterator
 
 
 class AbstractStack(metaclass=ABCMeta):
-    """Abstract base class for stack implementations."""
 
     def __init__(self) -> None:
         self._top = -1
@@ -56,14 +43,6 @@ class AbstractStack(metaclass=ABCMeta):
 
 
 class ArrayStack(AbstractStack):
-    """Stack implemented with a dynamic array.
-
-    Examples:
-        >>> s = ArrayStack()
-        >>> s.push(1)
-        >>> s.pop()
-        1
-    """
 
     def __init__(self, size: int = 10) -> None:
         """Initialize with a fixed-size array.
@@ -83,15 +62,7 @@ class ArrayStack(AbstractStack):
             probe -= 1
 
     def push(self, value: object) -> None:
-        """Push a value onto the stack.
-
-        Args:
-            value: The value to push.
-        """
-        self._top += 1
-        if self._top == len(self._array):
-            self._expand()
-        self._array[self._top] = value
+        pass
 
     def pop(self) -> object:
         """Remove and return the top element.
@@ -109,25 +80,13 @@ class ArrayStack(AbstractStack):
         return value
 
     def peek(self) -> object:
-        """Return the top element without removing it.
-
-        Returns:
-            The top element.
-
-        Raises:
-            IndexError: If the stack is empty.
-        """
-        if self.is_empty():
-            raise IndexError("Stack is empty")
-        return self._array[self._top]
+        pass
 
     def _expand(self) -> None:
-        """Double the size of the underlying array."""
-        self._array += [None] * len(self._array)
+        pass
 
 
 class StackNode:
-    """A single node in a linked-list-based stack."""
 
     def __init__(self, value: object) -> None:
         self.value = value
@@ -135,14 +94,6 @@ class StackNode:
 
 
 class LinkedListStack(AbstractStack):
-    """Stack implemented with a singly linked list.
-
-    Examples:
-        >>> s = LinkedListStack()
-        >>> s.push(1)
-        >>> s.pop()
-        1
-    """
 
     def __init__(self) -> None:
         super().__init__()
@@ -157,15 +108,7 @@ class LinkedListStack(AbstractStack):
             probe = probe.next
 
     def push(self, value: object) -> None:
-        """Push a value onto the stack.
-
-        Args:
-            value: The value to push.
-        """
-        node = StackNode(value)
-        node.next = self.head
-        self.head = node
-        self._top += 1
+        pass
 
     def pop(self) -> object:
         """Remove and return the top element.
@@ -184,14 +127,4 @@ class LinkedListStack(AbstractStack):
         return value
 
     def peek(self) -> object:
-        """Return the top element without removing it.
-
-        Returns:
-            The top element.
-
-        Raises:
-            IndexError: If the stack is empty.
-        """
-        if self.is_empty():
-            raise IndexError("Stack is empty")
-        return self.head.value
+        pass

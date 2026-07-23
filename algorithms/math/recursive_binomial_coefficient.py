@@ -1,15 +1,3 @@
-"""
-Recursive Binomial Coefficient
-
-Calculate the binomial coefficient C(n, k) using a recursive formula with
-the identity C(n, k) = (n/k) * C(n-1, k-1).
-
-Reference: https://en.wikipedia.org/wiki/Binomial_coefficient
-
-Complexity:
-    Time:  O(k)
-    Space: O(k) recursive stack
-"""
 
 from __future__ import annotations
 

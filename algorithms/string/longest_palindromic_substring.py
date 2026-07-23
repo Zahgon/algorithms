@@ -1,15 +1,3 @@
-"""
-Longest Palindromic Substring
-
-Given a string, find the longest palindromic substring using Manacher's
-algorithm, which runs in linear time.
-
-Reference: https://en.wikipedia.org/wiki/Longest_palindromic_substring
-
-Complexity:
-    Time:  O(n) using Manacher's algorithm
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

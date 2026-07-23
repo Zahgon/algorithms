@@ -1,19 +1,3 @@
-"""
-Best Time to Buy and Sell Stock
-
-Given an array of stock prices, find the maximum profit from a single
-buy-sell transaction (buy before sell).
-
-Reference: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
-
-Complexity:
-    max_profit_naive:
-        Time:  O(n^2)
-        Space: O(1)
-    max_profit_optimized:
-        Time:  O(n)
-        Space: O(1)
-"""
 
 from __future__ import annotations
 

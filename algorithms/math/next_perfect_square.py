@@ -1,15 +1,3 @@
-"""
-Next Perfect Square
-
-Given a number, find the next perfect square if the input is itself a perfect
-square. Otherwise, return -1.
-
-Reference: https://en.wikipedia.org/wiki/Square_number
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

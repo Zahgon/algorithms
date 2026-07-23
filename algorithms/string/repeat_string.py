@@ -1,15 +1,3 @@
-"""
-Repeated String Match
-
-Given two strings A and B, find the minimum number of times A has to be
-repeated such that B is a substring of the result. Return -1 if impossible.
-
-Reference: https://leetcode.com/problems/repeated-string-match/
-
-Complexity:
-    Time:  O(n * m) where n = len(A), m = len(B)
-    Space: O(n * (m/n + 2))
-"""
 
 from __future__ import annotations
 

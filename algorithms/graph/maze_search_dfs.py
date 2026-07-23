@@ -1,14 +1,3 @@
-"""
-Maze Search (DFS)
-
-Find the shortest path from the top-left corner to the bottom-right corner
-of a grid using depth-first search with backtracking.  Only cells with
-value 1 may be traversed.  Returns -1 if no path exists.
-
-Complexity:
-    Time:  O(4^(M*N)) worst case (backtracking)
-    Space: O(M * N)
-"""
 
 from __future__ import annotations
 

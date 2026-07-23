@@ -1,15 +1,3 @@
-"""
-Linked List Cycle Detection
-
-Given a linked list, determine if it has a cycle using Floyd's Tortoise and
-Hare algorithm without extra space.
-
-Reference: https://leetcode.com/problems/linked-list-cycle/
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

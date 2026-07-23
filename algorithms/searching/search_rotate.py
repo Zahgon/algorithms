@@ -1,16 +1,3 @@
-"""
-Search in Rotated Sorted Array
-
-Search for a target value in an array that was sorted in ascending order and
-then rotated at some unknown pivot.  One half of the array is always in sorted
-order; we identify that half and decide which side to search.
-
-Reference: https://en.wikipedia.org/wiki/Binary_search_algorithm
-
-Complexity:
-    Time:  O(1) best / O(log n) average / O(log n) worst
-    Space: O(1) iterative, O(log n) recursive
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Walls and Gates
-
-Fill each empty room (INF) with the distance to its nearest gate (0).
-Walls are represented by -1.
-
-Reference: https://leetcode.com/problems/walls-and-gates/
-
-Complexity:
-    Time:  O(M * N)
-    Space: O(M * N) recursion stack
-"""
 
 from __future__ import annotations
 

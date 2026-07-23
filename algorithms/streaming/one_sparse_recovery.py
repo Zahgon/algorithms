@@ -1,16 +1,3 @@
-"""
-Non-negative 1-Sparse Recovery
-
-Determines whether a dynamic stream of (value, sign) tuples is 1-sparse,
-meaning all values cancel out except for a single unique number. If so,
-returns that number; otherwise returns None.
-
-Reference: https://en.wikipedia.org/wiki/Sparse_recovery
-
-Complexity:
-    Time:  O(n * b) where n is stream length and b is bit width (32)
-    Space: O(b)
-"""
 
 from __future__ import annotations
 

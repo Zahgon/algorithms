@@ -1,15 +1,3 @@
-"""
-Array Sum Combinations
-
-Given three arrays and a target sum, find all three-element combinations
-(one element from each array) that add up to the target.
-
-Reference: https://en.wikipedia.org/wiki/Subset_sum_problem
-
-Complexity:
-    Time:  O(n^3) brute-force product of three arrays
-    Space: O(k) where k is the number of valid combinations
-"""
 
 from __future__ import annotations
 
@@ -101,10 +89,7 @@ def unique_array_sum_combinations(
     """
 
     def _check_sum(expected: int, *nums: int) -> tuple[bool, tuple[int, ...]]:
-        if sum(nums) == expected:
-            return (True, nums)
-        else:
-            return (False, nums)
+        pass
 
     product = itertools.product(array_a, array_b, array_c)
     func = partial(_check_sum, target)

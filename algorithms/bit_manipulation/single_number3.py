@@ -1,16 +1,3 @@
-"""
-Single Number 3
-
-Given an array where exactly two elements appear once and all others
-appear exactly twice, find those two unique elements in O(n) time and
-O(1) space.
-
-Reference: https://en.wikipedia.org/wiki/Exclusive_or
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

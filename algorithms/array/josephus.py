@@ -1,15 +1,3 @@
-"""
-Josephus Problem
-
-People sit in a circular fashion; every k-th person is eliminated until
-everyone has been removed. Yield the elimination order.
-
-Reference: https://en.wikipedia.org/wiki/Josephus_problem
-
-Complexity:
-    Time:  O(n^2) due to list.pop at arbitrary index
-    Space: O(1) auxiliary (yields in-place)
-"""
 
 from __future__ import annotations
 

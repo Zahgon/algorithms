@@ -1,15 +1,3 @@
-"""
-Delete Node in a Linked List
-
-Given only access to a node (not the tail) in a singly linked list, delete
-that node by copying the next node's value and skipping over it.
-
-Reference: https://leetcode.com/problems/delete-node-in-a-linked-list/
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,16 +1,3 @@
-r"""
-Binary Heap
-
-A min heap is a complete binary tree where each node is smaller than
-its children. The root is the minimum element. Uses an array
-representation with index 0 as a sentinel.
-
-Reference: https://en.wikipedia.org/wiki/Binary_heap
-
-Complexity:
-    Time:  O(log n) for insert and remove_min
-    Space: O(n)
-"""
 
 from __future__ import annotations
 
@@ -18,7 +5,6 @@ from abc import ABCMeta, abstractmethod
 
 
 class AbstractHeap(metaclass=ABCMeta):
-    """Abstract base class for binary heap implementations."""
 
     def __init__(self) -> None:  # noqa: B027
         """Initialize the abstract heap."""
@@ -68,15 +54,6 @@ class AbstractHeap(metaclass=ABCMeta):
 
 
 class BinaryHeap(AbstractHeap):
-    """Min binary heap using array representation.
-
-    Examples:
-        >>> heap = BinaryHeap()
-        >>> heap.insert(5)
-        >>> heap.insert(3)
-        >>> heap.remove_min()
-        3
-    """
 
     def __init__(self) -> None:
         """Initialize the binary heap with a sentinel at index 0."""

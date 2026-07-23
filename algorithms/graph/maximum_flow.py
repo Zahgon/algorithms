@@ -1,16 +1,3 @@
-"""
-Maximum Flow Algorithms
-
-Implements Ford-Fulkerson (DFS), Edmonds-Karp (BFS) and Dinic's algorithm
-for computing maximum flow in a flow network.
-
-Reference: https://en.wikipedia.org/wiki/Maximum_flow_problem
-
-Complexity:
-    Ford-Fulkerson: O(E * f)  where f is the max flow value
-    Edmonds-Karp:   O(V * E^2)
-    Dinic:          O(V^2 * E)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Bogo Sort
-
-Bogo sort repeatedly shuffles the array at random until it happens to be
-sorted.  It is extremely inefficient and used only for educational purposes.
-
-Reference: https://en.wikipedia.org/wiki/Bogosort
-
-Complexity:
-    Time:  O(n) best / O(n * n!) average / O(infinity) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Is Sorted
-
-Check whether a stack is sorted in ascending order from bottom to top
-using a single auxiliary stack.
-
-Reference: https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

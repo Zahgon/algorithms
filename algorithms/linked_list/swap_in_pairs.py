@@ -1,15 +1,3 @@
-"""
-Swap Nodes in Pairs
-
-Given a linked list, swap every two adjacent nodes and return the new head.
-Only node links are changed, not node values.
-
-Reference: https://leetcode.com/problems/swap-nodes-in-pairs/
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

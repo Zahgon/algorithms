@@ -1,17 +1,3 @@
-"""
-Two Sum
-
-Given a sorted array of integers and a target sum, find the 1-based indices of
-the two numbers that add up to the target.  Three approaches are provided:
-binary search, hash table, and two pointers.
-
-Reference: https://en.wikipedia.org/wiki/Subset_sum_problem
-
-Complexity:
-    two_sum   -- O(n log n) time, O(1) space   (binary search)
-    two_sum1  -- O(n) time, O(n) space          (hash table)
-    two_sum2  -- O(n) time, O(1) space          (two pointers)
-"""
 
 from __future__ import annotations
 

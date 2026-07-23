@@ -1,16 +1,3 @@
-"""
-Rabin-Miller Primality Test
-
-A probabilistic primality test where returning False guarantees the number
-is composite, and returning True means the number is probably prime with
-a 4^(-k) chance of error.
-
-Reference: https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test
-
-Complexity:
-    Time:  O(k * log^2(n))
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

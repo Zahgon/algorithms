@@ -1,15 +1,3 @@
-"""
-Unique Morse Code Representations
-
-Given a list of words, determine the number of unique Morse code
-transformations among all the words.
-
-Reference: https://leetcode.com/problems/unique-morse-code-words/
-
-Complexity:
-    Time:  O(n * k) where n is the number of words, k is average word length
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

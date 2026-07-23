@@ -1,15 +1,3 @@
-"""
-Panagram Checker
-
-Check whether a given string is a panagram (a sentence using every letter
-of the English alphabet at least once).
-
-Reference: https://en.wikipedia.org/wiki/Pangram
-
-Complexity:
-    Time:  O(n) where n is the length of the string
-    Space: O(1) since the letter set is bounded at 26
-"""
 
 from __future__ import annotations
 

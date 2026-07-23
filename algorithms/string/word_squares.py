@@ -1,15 +1,3 @@
-"""
-Word Squares
-
-Given a set of words (without duplicates), find all word squares that can be
-built from them. A word square reads the same horizontally and vertically.
-
-Reference: https://leetcode.com/problems/word-squares/
-
-Complexity:
-    Time:  O(n * 26^L) where n is the number of words, L is word length
-    Space: O(n * L) for the prefix map
-"""
 
 from __future__ import annotations
 

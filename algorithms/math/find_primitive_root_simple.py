@@ -1,16 +1,3 @@
-"""
-Primitive Root Finder
-
-Find all primitive roots of a positive integer n. A primitive root modulo n
-is an integer whose multiplicative order modulo n equals Euler's totient
-of n.
-
-Reference: https://en.wikipedia.org/wiki/Primitive_root_modulo_n
-
-Complexity:
-    Time:  O(n^2 log n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

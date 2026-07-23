@@ -1,10 +1,3 @@
-"""Simple linear regression — fit a line to (x, y) data.
-
-Computes the ordinary least-squares regression line y = mx + b
-without external libraries.
-
-Inspired by PR #871 (MakanFar).
-"""
 
 from __future__ import annotations
 

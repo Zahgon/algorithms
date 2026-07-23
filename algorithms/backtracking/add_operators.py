@@ -1,16 +1,3 @@
-"""
-Expression Add Operators
-
-Given a string of digits and a target value, return all possibilities to
-insert binary operators (+, -, *) between the digits so they evaluate to
-the target value.
-
-Reference: https://leetcode.com/problems/expression-add-operators/
-
-Complexity:
-    Time:  O(4^n) worst
-    Space: O(n) recursion depth
-"""
 
 from __future__ import annotations
 

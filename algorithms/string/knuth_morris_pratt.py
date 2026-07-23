@@ -1,15 +1,3 @@
-"""
-Knuth-Morris-Pratt String Search
-
-Given two sequences (text and pattern), return the list of start indexes in
-text that match the pattern using the KMP algorithm.
-
-Reference: https://en.wikipedia.org/wiki/Knuth%E2%80%93Morris%E2%80%93Pratt_algorithm
-
-Complexity:
-    Time:  O(n + m) where n = len(text), m = len(pattern)
-    Space: O(m) for the prefix table
-"""
 
 from __future__ import annotations
 

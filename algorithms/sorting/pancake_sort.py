@@ -1,16 +1,3 @@
-"""
-Pancake Sort
-
-Pancake sort sorts an array by repeatedly finding the maximum element in
-the unsorted portion, flipping it to the front, and then flipping the
-entire unsorted portion so the maximum lands at the end.
-
-Reference: https://en.wikipedia.org/wiki/Pancake_sorting
-
-Complexity:
-    Time:  O(n) best / O(n^2) average / O(n^2) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Reverse String
-
-Reverse a string using four different approaches: recursive, iterative,
-pythonic (using reversed), and ultra-pythonic (using slicing).
-
-Reference: https://en.wikipedia.org/wiki/String_(computer_science)#Reversal
-
-Complexity:
-    Time:  O(n) for all approaches
-    Space: O(n) for all approaches, O(log n) stack for recursive
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Letter Combinations of a Phone Number
-
-Given a digit string, return all possible letter combinations that the
-number could represent using a telephone keypad mapping.
-
-Reference: https://leetcode.com/problems/letter-combinations-of-a-phone-number/
-
-Complexity:
-    Time:  O(4^n) where n is the number of digits
-    Space: O(4^n) for the result list
-"""
 
 from __future__ import annotations
 

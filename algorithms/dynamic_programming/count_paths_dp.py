@@ -1,10 +1,3 @@
-"""Count paths in a grid — recursive, memoized, and bottom-up DP.
-
-Count the number of unique paths from the top-left to the bottom-right
-of an m x n grid, moving only right or down.
-
-Inspired by PR #857 (c-cret).
-"""
 
 from __future__ import annotations
 

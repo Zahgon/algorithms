@@ -1,17 +1,3 @@
-"""Binary Search Tree implementation.
-
-A BST is a node-based binary tree where each node's left subtree contains
-only nodes with data less than the node's data, and the right subtree
-contains only nodes with data greater than the node's data.
-
-Operations and complexities (n = number of nodes):
-    - insert:    O(log n) average, O(n) worst case
-    - search:    O(log n) average, O(n) worst case
-    - size:      O(n)
-    - preorder:  O(n)
-    - inorder:   O(n)
-    - postorder: O(n)
-"""
 from __future__ import annotations
 
 
@@ -27,16 +13,13 @@ class BST:
         self.root: Node | None = None
 
     def get_root(self) -> Node | None:
-        return self.root
+        pass
 
     def size(self) -> int:
-        """Return the number of nodes in the tree. Complexity: O(n)."""
-        return self._recur_size(self.root)
+        pass
 
     def _recur_size(self, root: Node | None) -> int:
-        if root is None:
-            return 0
-        return 1 + self._recur_size(root.left) + self._recur_size(root.right)
+        pass
 
     def search(self, data: int) -> bool:
         """Return True if data exists in the tree. Complexity: O(log n) average."""

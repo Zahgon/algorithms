@@ -1,15 +1,3 @@
-"""
-First Cyclic Node
-
-Given a linked list, find the first node of a cycle in it using Floyd's
-cycle-finding algorithm (Tortoise and Hare).
-
-Reference: https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_tortoise_and_hare
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,17 +1,3 @@
-"""
-Shell Sort
-
-Shell sort is a generalisation of insertion sort that allows the exchange
-of elements that are far apart.  The gap between compared elements is
-gradually reduced until it becomes 1, at which point the algorithm
-behaves like a standard insertion sort.
-
-Reference: https://en.wikipedia.org/wiki/Shellsort
-
-Complexity:
-    Time:  O(n log n) best / O(n^(4/3)) average / O(n^2) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

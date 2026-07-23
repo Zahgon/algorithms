@@ -1,15 +1,3 @@
-"""
-Rotate Image
-
-Rotate an n x n 2D matrix representing an image by 90 degrees clockwise,
-in-place. First reverse the rows top-to-bottom, then transpose.
-
-Reference: https://leetcode.com/problems/rotate-image/
-
-Complexity:
-    Time:  O(n^2)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

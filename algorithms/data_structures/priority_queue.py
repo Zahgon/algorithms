@@ -1,15 +1,3 @@
-"""
-Priority Queue (Linear Array)
-
-A priority queue implementation using a sorted linear array. Elements
-are inserted in order so that extraction of the minimum is O(1).
-
-Reference: https://en.wikipedia.org/wiki/Priority_queue
-
-Complexity:
-    Time:  O(n) for push, O(1) for pop
-    Space: O(n)
-"""
 
 from __future__ import annotations
 
@@ -19,12 +7,6 @@ from typing import Any
 
 
 class PriorityQueueNode:
-    """A node holding data and its priority.
-
-    Args:
-        data: The stored value.
-        priority: The priority of this node.
-    """
 
     def __init__(self, data: Any, priority: Any) -> None:
         self.data = data
@@ -40,15 +22,6 @@ class PriorityQueueNode:
 
 
 class PriorityQueue:
-    """Priority queue backed by a sorted linear array.
-
-    Examples:
-        >>> pq = PriorityQueue([3, 1, 2])
-        >>> pq.pop()
-        1
-        >>> pq.size()
-        2
-    """
 
     def __init__(
         self,
@@ -78,27 +51,10 @@ class PriorityQueue:
         return f"PriorityQueue({self.priority_queue_list!r})"
 
     def size(self) -> int:
-        """Return the number of elements in the queue.
-
-        Returns:
-            The queue size.
-        """
-        return len(self.priority_queue_list)
+        pass
 
     def push(self, item: Any, priority: Any = None) -> None:
-        """Insert an item with the given priority.
-
-        Args:
-            item: The value to insert.
-            priority: Priority value; defaults to the item itself.
-        """
-        priority = item if priority is None else priority
-        node = PriorityQueueNode(item, priority)
-        for index, current in enumerate(self.priority_queue_list):
-            if current.priority < node.priority:
-                self.priority_queue_list.insert(index, node)
-                return
-        self.priority_queue_list.append(node)
+        pass
 
     def pop(self) -> Any:
         """Remove and return the item with the lowest priority.

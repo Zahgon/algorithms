@@ -1,15 +1,3 @@
-"""
-Pythagorean Theorem
-
-Given the lengths of two sides of a right-angled triangle, compute the
-length of the third side using the Pythagorean theorem.
-
-Reference: https://en.wikipedia.org/wiki/Pythagorean_theorem
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,16 +1,3 @@
-"""
-Rotate Array
-
-Rotate an array of n elements to the right by k steps.
-Three algorithm variants are provided with different time complexities.
-
-Reference: https://leetcode.com/problems/rotate-array/
-
-Complexity:
-    rotate_v1: Time O(n*k), Space O(n)
-    rotate_v2: Time O(n),   Space O(n)
-    rotate_v3: Time O(n),   Space O(n)
-"""
 
 from __future__ import annotations
 

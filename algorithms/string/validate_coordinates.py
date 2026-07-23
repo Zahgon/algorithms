@@ -1,15 +1,3 @@
-"""
-Validate Coordinates
-
-Validate if given parameters are valid geographical coordinates.
-Latitude must be between -90 and 90, longitude between -180 and 180.
-
-Reference: https://en.wikipedia.org/wiki/Geographic_coordinate_system
-
-Complexity:
-    Time:  O(n) where n is the length of the coordinate string
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

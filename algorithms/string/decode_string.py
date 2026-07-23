@@ -1,16 +1,3 @@
-"""
-Decode String
-
-Given an encoded string, return its decoded string. The encoding rule is
-k[encoded_string], where the encoded_string inside the brackets is repeated
-exactly k times.
-
-Reference: https://leetcode.com/problems/decode-string/
-
-Complexity:
-    Time:  O(n * max_k) where n is the length of the string
-    Space: O(n) for the stack
-"""
 
 from __future__ import annotations
 

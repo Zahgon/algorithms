@@ -1,15 +1,3 @@
-"""
-Is Palindrome
-
-Determine if a string is a palindrome, considering only alphanumeric
-characters and ignoring cases. Multiple approaches are provided.
-
-Reference: https://en.wikipedia.org/wiki/Palindrome
-
-Complexity:
-    Time:  O(n) for all variations
-    Space: O(n) for variations that create new strings, O(1) for two-pointer
-"""
 
 from __future__ import annotations
 

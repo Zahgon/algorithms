@@ -1,15 +1,3 @@
-"""
-Longest Consecutive Sequence in Binary Tree
-
-Given a binary tree, find the length of the longest consecutive sequence path
-from parent to child (values increasing by one).
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(n)
-    Space: O(n) due to recursion stack
-"""
 
 from __future__ import annotations
 

@@ -1,14 +1,3 @@
-"""
-A* (A-star) Search Algorithm
-
-Finds the shortest path in a weighted graph using a heuristic function.
-
-Reference: https://en.wikipedia.org/wiki/A*_search_algorithm
-
-Complexity:
-    Time:  O(E log V) with a binary heap
-    Space: O(V)
-"""
 
 from __future__ import annotations
 

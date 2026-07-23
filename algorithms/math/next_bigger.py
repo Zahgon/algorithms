@@ -1,15 +1,3 @@
-"""
-Next Bigger Number with Same Digits
-
-Given a number, find the next higher number that uses the exact same set of
-digits. This is equivalent to finding the next permutation.
-
-Reference: https://en.wikipedia.org/wiki/Permutation#Generation_in_lexicographic_order
-
-Complexity:
-    Time:  O(n) where n is the number of digits
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

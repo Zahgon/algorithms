@@ -1,15 +1,3 @@
-"""
-Summing Digits Power
-
-Find all integers in a range where each digit raised to its positional power
-(1-indexed) sums to the number itself (e.g., 89 = 8^1 + 9^2).
-
-Reference: https://en.wikipedia.org/wiki/Perfect_digit-to-digit_invariant
-
-Complexity:
-    Time:  O((high - low) * d) where d is the number of digits
-    Space: O(result size)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Interpolation Search
-
-Search for a target value in a uniformly distributed sorted array by
-estimating the position of the target using linear interpolation.
-
-Reference: https://en.wikipedia.org/wiki/Interpolation_search
-
-Complexity:
-    Time:  O(1) best / O(log log n) average / O(n) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

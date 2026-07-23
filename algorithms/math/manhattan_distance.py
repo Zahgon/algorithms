@@ -1,10 +1,3 @@
-"""Manhattan distance — L1 distance between two points.
-
-Also known as taxicab distance or city-block distance, it is the sum
-of absolute differences of coordinates.
-
-Inspired by PR #877 (ChinZhengSheng).
-"""
 
 from __future__ import annotations
 

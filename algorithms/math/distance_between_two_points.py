@@ -1,15 +1,3 @@
-"""
-Distance Between Two Points in 2D Space
-
-Calculate the Euclidean distance between two points using the distance
-formula derived from the Pythagorean theorem.
-
-Reference: https://en.wikipedia.org/wiki/Euclidean_distance
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

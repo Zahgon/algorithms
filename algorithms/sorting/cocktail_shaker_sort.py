@@ -1,15 +1,3 @@
-"""
-Cocktail Shaker Sort
-
-Cocktail shaker sort is a variation of bubble sort that traverses the
-list alternately from left-to-right and right-to-left.
-
-Reference: https://en.wikipedia.org/wiki/Cocktail_shaker_sort
-
-Complexity:
-    Time:  O(n) best / O(n^2) average / O(n^2) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

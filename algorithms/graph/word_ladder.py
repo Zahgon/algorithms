@@ -1,16 +1,3 @@
-"""
-Word Ladder (Bidirectional BFS)
-
-Given two words and a dictionary, find the length of the shortest
-transformation sequence where only one letter changes at each step and
-every intermediate word must exist in the dictionary.
-
-Reference: https://leetcode.com/problems/word-ladder/
-
-Complexity:
-    Time:  O(N * L^2)  where N = size of word list, L = word length
-    Space: O(N * L)
-"""
 
 from __future__ import annotations
 

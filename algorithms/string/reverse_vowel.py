@@ -1,15 +1,3 @@
-"""
-Reverse Vowels of a String
-
-Given a string, reverse only the vowels while keeping all other characters
-in their original positions.
-
-Reference: https://leetcode.com/problems/reverse-vowels-of-a-string/
-
-Complexity:
-    Time:  O(n) where n is the length of the string
-    Space: O(n) for the character list
-"""
 
 from __future__ import annotations
 

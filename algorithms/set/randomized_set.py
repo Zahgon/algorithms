@@ -1,15 +1,3 @@
-"""
-Randomized Set
-
-A data structure that supports insert, remove, and get-random-element
-operations, all in average O(1) time.
-
-Reference: https://leetcode.com/problems/insert-delete-getrandom-o1/
-
-Complexity:
-    Time:  O(1) average for insert, remove, and random_element
-    Space: O(n)
-"""
 
 from __future__ import annotations
 
@@ -17,7 +5,6 @@ import random
 
 
 class RandomizedSet:
-    """A set supporting O(1) insert, remove, and random access."""
 
     def __init__(self) -> None:
         self.elements: list[int] = []
@@ -51,9 +38,4 @@ class RandomizedSet:
         self.index_map[last] = index
 
     def random_element(self) -> int:
-        """Return a random element from the set.
-
-        Returns:
-            A randomly chosen element.
-        """
-        return random.choice(self.elements)
+        pass

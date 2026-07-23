@@ -1,15 +1,3 @@
-"""
-Factorial
-
-Compute the factorial of a non-negative integer, with optional modular
-arithmetic support.
-
-Reference: https://en.wikipedia.org/wiki/Factorial
-
-Complexity:
-    Time:  O(n)
-    Space: O(1) iterative, O(n) recursive
-"""
 
 from __future__ import annotations
 

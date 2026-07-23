@@ -1,16 +1,3 @@
-"""
-Pacific Atlantic Water Flow
-
-Given an m*n matrix of heights, find all cells from which water can flow
-to both the Pacific (top / left edges) and Atlantic (bottom / right edges)
-oceans.
-
-Reference: https://leetcode.com/problems/pacific-atlantic-water-flow/
-
-Complexity:
-    Time:  O(M * N)
-    Space: O(M * N)
-"""
 
 from __future__ import annotations
 

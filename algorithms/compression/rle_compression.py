@@ -1,16 +1,3 @@
-"""
-Run-Length Encoding (RLE)
-
-A simple lossless compression algorithm that encodes consecutive repeated
-characters as a count followed by the character. Decompression fully recovers
-the original data.
-
-Reference: https://en.wikipedia.org/wiki/Run-length_encoding
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

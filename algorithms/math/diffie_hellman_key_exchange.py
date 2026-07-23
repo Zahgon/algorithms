@@ -1,16 +1,3 @@
-"""
-Diffie-Hellman Key Exchange
-
-Implements the Diffie-Hellman key exchange protocol, which enables two parties
-to establish a shared secret over an insecure channel using discrete
-logarithm properties.
-
-Reference: https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange
-
-Complexity:
-    Time:  O(p) for primitive root finding, O(log(p)) for key generation
-    Space: O(p) for primitive root list
-"""
 
 from __future__ import annotations
 

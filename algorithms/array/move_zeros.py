@@ -1,15 +1,3 @@
-"""
-Move Zeros
-
-Move all zeros in an array to the end while preserving the relative order
-of the non-zero (and non-integer-zero) elements.
-
-Reference: https://leetcode.com/problems/move-zeroes/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

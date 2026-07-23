@@ -1,15 +1,3 @@
-"""
-Encode and Decode Strings
-
-Design an algorithm to encode a list of strings to a single string, and
-decode it back to the original list of strings.
-
-Reference: https://leetcode.com/problems/encode-and-decode-strings/
-
-Complexity:
-    Time:  O(n) for both encode and decode
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

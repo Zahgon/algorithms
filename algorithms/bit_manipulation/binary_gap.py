@@ -1,16 +1,3 @@
-"""
-Binary Gap
-
-Given a positive integer N, find and return the longest distance between two
-consecutive 1-bits in the binary representation of N. If there are not two
-consecutive 1-bits, return 0.
-
-Reference: https://en.wikipedia.org/wiki/Hamming_distance
-
-Complexity:
-    Time:  O(log n) where n is the input integer
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

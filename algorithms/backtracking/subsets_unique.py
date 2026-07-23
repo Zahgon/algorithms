@@ -1,15 +1,3 @@
-"""
-Unique Subsets
-
-Given a collection of integers that might contain duplicates, return all
-possible unique subsets (the power set without duplicates).
-
-Reference: https://leetcode.com/problems/subsets-ii/
-
-Complexity:
-    Time:  O(2^n) where n is the number of elements
-    Space: O(2^n) to store all subsets
-"""
 
 from __future__ import annotations
 

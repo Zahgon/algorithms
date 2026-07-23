@@ -1,16 +1,3 @@
-"""
-Bellman-Ford Algorithm for Single-Source Shortest Path
-
-Finds the shortest paths from a source vertex to all other vertices in a
-weighted directed graph.  Unlike Dijkstra's algorithm it can handle graphs
-with negative edge weights.
-
-Reference: https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm
-
-Complexity:
-    Time:  O(V * E)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Is Rotated String
-
-Given two strings, determine if the second is a rotated version of the first.
-Two approaches are provided: concatenation check and brute force.
-
-Reference: https://leetcode.com/problems/rotate-string/
-
-Complexity:
-    Time:  O(n) for concatenation approach, O(n^2) for brute force
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

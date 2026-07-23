@@ -1,15 +1,3 @@
-"""
-Binary Search
-
-Search for an element in a sorted array by repeatedly dividing the search
-interval in half.
-
-Reference: https://en.wikipedia.org/wiki/Binary_search_algorithm
-
-Complexity:
-    Time:  O(1) best / O(log n) average / O(log n) worst
-    Space: O(1) iterative, O(log n) recursive
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Simplify Path
-
-Given an absolute Unix-style file path, simplify it by resolving '.'
-(current directory), '..' (parent directory), and multiple slashes.
-
-Reference: https://leetcode.com/problems/simplify-path/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

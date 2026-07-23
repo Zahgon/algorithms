@@ -1,15 +1,3 @@
-"""
-Add Bitwise Operator
-
-Add two positive integers without using the '+' operator, using only
-bitwise operations (AND, XOR, shift).
-
-Reference: https://en.wikipedia.org/wiki/Adder_(electronics)
-
-Complexity:
-    Time:  O(log n) where n is the larger of the two inputs
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

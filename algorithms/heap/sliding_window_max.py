@@ -1,15 +1,3 @@
-"""
-Sliding Window Maximum (Heap-based)
-
-Given an array and a window size k, find the maximum element in each
-sliding window using a deque that maintains decreasing order of values.
-
-Reference: https://leetcode.com/problems/sliding-window-maximum/
-
-Complexity:
-    Time:  O(n)
-    Space: O(k)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Exchange Sort
-
-Exchange sort compares every pair of elements and swaps them if they are
-out of order.  It is conceptually similar to bubble sort.
-
-Reference: https://en.wikipedia.org/wiki/Sorting_algorithm#Exchange_sort
-
-Complexity:
-    Time:  O(n^2) best / O(n^2) average / O(n^2) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

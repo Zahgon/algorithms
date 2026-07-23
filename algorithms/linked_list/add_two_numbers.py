@@ -1,16 +1,3 @@
-"""
-Add Two Numbers (Linked List)
-
-Given two non-empty linked lists representing two non-negative integers with
-digits stored in reverse order, add the two numbers and return the sum as a
-linked list.
-
-Reference: https://leetcode.com/problems/add-two-numbers/
-
-Complexity:
-    Time:  O(max(m, n))
-    Space: O(max(m, n))
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Symmetric Tree
-
-Given a binary tree, check whether it is a mirror of itself (i.e., symmetric
-around its center). Provides both recursive and iterative solutions.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

@@ -1,16 +1,3 @@
-"""
-Bucket Sort
-
-Bucket sort distributes elements into a number of buckets, sorts each
-bucket individually (here using insertion sort), and then concatenates
-all buckets.
-
-Reference: https://en.wikipedia.org/wiki/Bucket_sort
-
-Complexity:
-    Time:  O(n + k) best / O(n + k) average / O(n^2) worst
-    Space: O(n + k)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Remove Bit
-
-Remove a single bit at a specific position from an integer, shifting
-higher bits down to fill the gap.
-
-Reference: https://en.wikipedia.org/wiki/Bit_manipulation
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

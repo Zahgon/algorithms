@@ -1,15 +1,3 @@
-"""
-Binary Tree to Doubly Linked List
-
-Converts a binary tree to a sorted doubly linked list in-place by
-rearranging the left and right pointers of each node.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(n)
-    Space: O(n) due to recursion stack
-"""
 
 from __future__ import annotations
 

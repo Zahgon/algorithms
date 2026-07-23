@@ -1,17 +1,3 @@
-"""
-Topological Sort
-
-Topological sort produces a linear ordering of vertices in a directed
-acyclic graph (DAG) such that for every directed edge (u, v), vertex u
-comes before v.  Two implementations are provided: one recursive
-(DFS-based) and one iterative.
-
-Reference: https://en.wikipedia.org/wiki/Topological_sorting
-
-Complexity:
-    Time:  O(V + E)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 

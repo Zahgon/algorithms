@@ -1,10 +1,3 @@
-"""Swap characters — check if two strings can be made equal by one swap.
-
-Given two strings of equal length, determine whether exactly one swap
-of two characters in the first string can make it equal to the second.
-
-Inspired by PR #890 (Thejas-1).
-"""
 
 from __future__ import annotations
 

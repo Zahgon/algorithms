@@ -1,15 +1,3 @@
-"""
-Hailstone Sequence (Collatz Conjecture)
-
-Generate the hailstone sequence starting from n: if n is even, next is n/2;
-if n is odd, next is 3n + 1. The sequence ends when it reaches 1.
-
-Reference: https://en.wikipedia.org/wiki/Collatz_conjecture
-
-Complexity:
-    Time:  O(unknown) - conjectured to always terminate
-    Space: O(sequence length)
-"""
 
 from __future__ import annotations
 

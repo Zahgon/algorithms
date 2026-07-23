@@ -1,15 +1,3 @@
-"""
-One Edit Distance
-
-Given two strings, determine if they are exactly one edit distance apart.
-An edit is an insertion, deletion, or replacement of a single character.
-
-Reference: https://leetcode.com/problems/one-edit-distance/
-
-Complexity:
-    Time:  O(n) where n is the length of the shorter string
-    Space: O(n) for string slicing
-"""
 
 from __future__ import annotations
 

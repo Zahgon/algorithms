@@ -1,16 +1,3 @@
-"""
-Cosine Similarity
-
-Calculate the cosine similarity between two vectors, which measures the
-cosine of the angle between them. Values range from -1 (opposite) to 1
-(identical direction).
-
-Reference: https://en.wikipedia.org/wiki/Cosine_similarity
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

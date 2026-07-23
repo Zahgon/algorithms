@@ -1,21 +1,8 @@
-"""
-Dijkstra's Single-Source Shortest-Path Algorithm
-
-Finds shortest distances from a source vertex to every other vertex in a
-graph with non-negative edge weights.
-
-Reference: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
-
-Complexity:
-    Time:  O(V^2)  (adjacency-matrix representation)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 
 
 class Dijkstra:
-    """A fully connected directed graph with edge weights."""
 
     def __init__(self, vertex_count: int) -> None:
         """Initialise graph with *vertex_count* vertices.

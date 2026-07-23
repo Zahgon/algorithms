@@ -1,16 +1,3 @@
-"""
-Planting Trees
-
-Given an even number of trees along one side of a road, calculate the
-minimum total distance to move them into valid positions on both sides
-at even intervals.
-
-Reference: https://en.wikipedia.org/wiki/Dynamic_programming
-
-Complexity:
-    Time:  O(n^2)
-    Space: O(n^2)
-"""
 
 from __future__ import annotations
 

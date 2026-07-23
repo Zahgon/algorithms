@@ -1,15 +1,3 @@
-"""
-Hosoya Triangle
-
-The Hosoya triangle (originally Fibonacci triangle) is a triangular arrangement
-of numbers where each entry is the sum of two entries above it.
-
-Reference: https://en.wikipedia.org/wiki/Hosoya%27s_triangle
-
-Complexity:
-    Time:  O(n^3)  (naive recursive per entry)
-    Space: O(n)    (call stack depth)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Plus One
-
-Given a non-negative number represented as an array of digits (big-endian),
-add one to the number and return the resulting digit array.
-
-Reference: https://leetcode.com/problems/plus-one/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n) for v1, O(1) auxiliary for v2 and v3
-"""
 
 from __future__ import annotations
 

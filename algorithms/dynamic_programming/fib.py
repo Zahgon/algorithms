@@ -1,22 +1,3 @@
-"""
-Fibonacci Number
-
-Compute the n-th Fibonacci number using three different approaches:
-recursive, list-based DP, and iterative.
-
-Reference: https://en.wikipedia.org/wiki/Fibonacci_number
-
-Complexity:
-    fib_recursive:
-        Time:  O(2^n)
-        Space: O(n)  (call stack)
-    fib_list:
-        Time:  O(n)
-        Space: O(n)
-    fib_iter:
-        Time:  O(n)
-        Space: O(1)
-"""
 
 from __future__ import annotations
 

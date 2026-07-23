@@ -1,15 +1,3 @@
-"""
-Unique Permutations
-
-Given a collection of numbers that might contain duplicates, return all
-possible unique permutations.
-
-Reference: https://leetcode.com/problems/permutations-ii/
-
-Complexity:
-    Time:  O(n * n!) worst case
-    Space: O(n * n!) to store all unique permutations
-"""
 
 from __future__ import annotations
 

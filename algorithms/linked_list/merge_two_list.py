@@ -1,15 +1,3 @@
-"""
-Merge Two Sorted Lists
-
-Merge two sorted linked lists into a single sorted list by splicing together
-the nodes of the two input lists.
-
-Reference: https://leetcode.com/problems/merge-two-sorted-lists/
-
-Complexity:
-    Time:  O(m + n)
-    Space: O(1) iterative, O(m + n) recursive
-"""
 
 from __future__ import annotations
 

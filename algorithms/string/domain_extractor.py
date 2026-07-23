@@ -1,15 +1,3 @@
-"""
-Domain Name Extractor
-
-Given a URL as a string, parse out just the domain name and return it.
-Uses only the .split() built-in function without regex or urlparse.
-
-Reference: https://en.wikipedia.org/wiki/Domain_name
-
-Complexity:
-    Time:  O(n) where n is the length of the URL
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

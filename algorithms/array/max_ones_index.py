@@ -1,15 +1,3 @@
-"""
-Max Ones Index
-
-Find the index of the 0 that, when replaced with 1, produces the longest
-continuous sequence of 1s in a binary array. Returns -1 if no 0 exists.
-
-Reference: https://www.geeksforgeeks.org/find-index-0-replaced-1-get-longest-continuous-sequence-1s-binary-array/
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Maximum Flow via DFS
-
-Computes maximum flow in a network represented as an adjacency matrix,
-using DFS to find augmenting paths.
-
-Reference: https://en.wikipedia.org/wiki/Ford%E2%80%93Fulkerson_algorithm
-
-Complexity:
-    Time:  O(E * f)  where f is the max flow value
-    Space: O(V^2)
-"""
 
 from __future__ import annotations
 

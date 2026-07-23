@@ -1,15 +1,3 @@
-"""
-Fast Fourier Transform (Cooley-Tukey)
-
-Compute the Discrete Fourier Transform of a sequence using the Cooley-Tukey
-radix-2 decimation-in-time algorithm. Input length must be a power of 2.
-
-Reference: https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm
-
-Complexity:
-    Time:  O(n log n)
-    Space: O(n log n)
-"""
 
 from __future__ import annotations
 

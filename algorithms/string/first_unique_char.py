@@ -1,15 +1,3 @@
-"""
-First Unique Character in a String
-
-Given a string, find the first non-repeating character and return its index.
-If no unique character exists, return -1.
-
-Reference: https://leetcode.com/problems/first-unique-character-in-a-string/
-
-Complexity:
-    Time:  O(n^2) worst case due to nested comparisons
-    Space: O(n) for the banned list
-"""
 
 from __future__ import annotations
 

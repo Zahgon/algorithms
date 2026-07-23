@@ -1,16 +1,3 @@
-"""
-Count Islands (BFS)
-
-Given a 2D grid of 1s (land) and 0s (water), count the number of islands
-using breadth-first search.  An island is a group of adjacent lands
-connected horizontally or vertically.
-
-Reference: https://leetcode.com/problems/number-of-islands/
-
-Complexity:
-    Time:  O(M * N)
-    Space: O(M * N)
-"""
 
 from __future__ import annotations
 

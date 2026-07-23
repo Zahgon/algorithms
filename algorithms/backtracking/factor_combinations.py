@@ -1,15 +1,3 @@
-"""
-Factor Combinations
-
-Given an integer n, return all possible combinations of its factors.
-Factors should be greater than 1 and less than n.
-
-Reference: https://leetcode.com/problems/factor-combinations/
-
-Complexity:
-    Time:  O(n * log(n)) approximate
-    Space: O(log(n)) recursion depth
-"""
 
 from __future__ import annotations
 

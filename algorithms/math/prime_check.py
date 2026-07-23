@@ -1,15 +1,3 @@
-"""
-Primality Test
-
-Check whether a given integer is prime using trial division with 6k +/- 1
-optimization.
-
-Reference: https://en.wikipedia.org/wiki/Primality_test
-
-Complexity:
-    Time:  O(sqrt(n))
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

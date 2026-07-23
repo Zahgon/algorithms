@@ -1,15 +1,3 @@
-"""
-Maximum Contiguous Subsequence Sum (Kadane's Algorithm)
-
-Finds the maximum sum of a contiguous sub-array within a one-dimensional
-array of numbers.  The algorithm is greedy / dynamic-programming hybrid.
-
-Reference: https://en.wikipedia.org/wiki/Maximum_subarray_problem
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

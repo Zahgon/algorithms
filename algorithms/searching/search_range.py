@@ -1,16 +1,3 @@
-"""
-Search Range
-
-Given a sorted array of integers and a target value, find the starting and
-ending positions of the target.  Returns [-1, -1] if the target is not found.
-
-Reference: https://en.wikipedia.org/wiki/Binary_search_algorithm
-
-Complexity:
-    Time:  O(log n + k) where k is the number of occurrences in the worst
-           case for the backward scan, O(log n) for the initial search
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

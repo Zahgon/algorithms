@@ -1,15 +1,3 @@
-"""
-Delete Reoccurring Characters
-
-Given a string, delete any reoccurring characters and return the new string
-containing only the first occurrence of each character.
-
-Reference: https://en.wikipedia.org/wiki/Duplicate_removal
-
-Complexity:
-    Time:  O(n) where n is the length of the string
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

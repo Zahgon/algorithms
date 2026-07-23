@@ -1,15 +1,3 @@
-"""
-Minimum Perfect Squares Sum
-
-Determine the minimum number of perfect squares that sum to a given integer.
-By Lagrange's four-square theorem, the answer is always between 1 and 4.
-
-Reference: https://en.wikipedia.org/wiki/Lagrange%27s_four-square_theorem
-
-Complexity:
-    Time:  O(sqrt(n))
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

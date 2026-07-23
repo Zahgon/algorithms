@@ -1,15 +1,3 @@
-"""
-Maximum Flow via BFS
-
-Computes maximum flow in a network represented as an adjacency matrix,
-using BFS to find augmenting paths.
-
-Reference: https://en.wikipedia.org/wiki/Ford%E2%80%93Fulkerson_algorithm
-
-Complexity:
-    Time:  O(V * E^2)
-    Space: O(V^2)
-"""
 
 from __future__ import annotations
 

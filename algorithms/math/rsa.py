@@ -1,15 +1,3 @@
-"""
-RSA Encryption Algorithm
-
-Implements RSA key generation, encryption, and decryption. RSA uses separate
-public and private keys where ((x^e)^d) % n == x % n.
-
-Reference: https://en.wikipedia.org/wiki/RSA_(cryptosystem)
-
-Complexity:
-    Time:  O(k^3) for key generation (k = bit length)
-    Space: O(k)
-"""
 
 from __future__ import annotations
 

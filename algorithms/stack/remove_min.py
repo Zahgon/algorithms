@@ -1,15 +1,3 @@
-"""
-Remove Min from Stack
-
-Remove the smallest value from a stack, preserving the relative order
-of the remaining elements.
-
-Reference: https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

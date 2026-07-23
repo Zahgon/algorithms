@@ -1,16 +1,3 @@
-"""
-Meeting Rooms
-
-Given an array of meeting time intervals consisting of start and end times
-[[s1, e1], [s2, e2], ...] (si < ei), determine if a person could attend
-all meetings (i.e. no two meetings overlap).
-
-Reference: https://leetcode.com/problems/meeting-rooms/
-
-Complexity:
-    Time:  O(n log n) best / O(n log n) average / O(n log n) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

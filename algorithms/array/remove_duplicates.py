@@ -1,15 +1,3 @@
-"""
-Remove Duplicates
-
-Remove duplicate elements from an array while preserving the original order.
-Handles both hashable and unhashable items.
-
-Reference: https://en.wikipedia.org/wiki/Duplicate_code
-
-Complexity:
-    Time:  O(n) for hashable items / O(n^2) worst case for unhashable items
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

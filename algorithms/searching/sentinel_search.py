@@ -1,12 +1,3 @@
-"""Sentinel linear search — a small optimisation over naive linear search.
-
-By placing the target at the end of the array (as a sentinel), we can
-remove the bounds check from the inner loop, roughly halving comparisons.
-
-Time: O(n) — same asymptotic complexity but fewer comparisons in practice.
-
-Inspired by PR #907 (Abhishek-Pashte).
-"""
 
 from __future__ import annotations
 

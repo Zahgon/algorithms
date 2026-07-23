@@ -1,14 +1,3 @@
-"""
-Permutations
-
-Given a collection of distinct elements, return all possible permutations.
-
-Reference: https://en.wikipedia.org/wiki/Permutation
-
-Complexity:
-    Time:  O(n * n!) where n is the number of elements
-    Space: O(n * n!) to store all permutations
-"""
 
 from __future__ import annotations
 

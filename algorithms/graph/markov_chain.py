@@ -1,15 +1,3 @@
-"""
-Markov Chain
-
-Provides utilities for stepping through and iterating a discrete Markov chain
-described as a dictionary of transition probabilities.
-
-Reference: https://en.wikipedia.org/wiki/Markov_chain
-
-Complexity:
-    Time:  O(S) per step, where S is the number of states
-    Space: O(S)
-"""
 
 from __future__ import annotations
 

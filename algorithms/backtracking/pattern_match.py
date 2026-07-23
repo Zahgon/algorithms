@@ -1,16 +1,3 @@
-"""
-Pattern Matching
-
-Given a pattern and a string, determine if the string follows the same
-pattern. A full match means a bijection between each letter in the pattern
-and a non-empty substring in the string.
-
-Reference: https://leetcode.com/problems/word-pattern-ii/
-
-Complexity:
-    Time:  O(n^m) where n is string length, m is pattern length
-    Space: O(m) recursion depth plus mapping storage
-"""
 
 from __future__ import annotations
 

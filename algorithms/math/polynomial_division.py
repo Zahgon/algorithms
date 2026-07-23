@@ -1,11 +1,3 @@
-"""Polynomial long division.
-
-Divide polynomial *dividend* by *divisor* and return (quotient, remainder).
-Polynomials are represented as lists of coefficients from highest to lowest
-degree.  E.g. [1, -3, 2] represents x^2 - 3x + 2.
-
-Inspired by PR #840 (KTH-Software-Engineering-DD2480).
-"""
 
 from __future__ import annotations
 
@@ -36,7 +28,6 @@ def polynomial_division(
         quotient.append(coeff)
         for j in range(len(divisor)):
             remainder[i + j] -= coeff * divisor[j]
-    # The remainder is the tail of the array
     remainder = remainder[len_diff + 1 :]
     if not remainder:
         remainder = [0.0]

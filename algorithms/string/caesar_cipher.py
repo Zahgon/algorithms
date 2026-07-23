@@ -1,15 +1,3 @@
-"""
-Caesar Cipher
-
-Caesar's cipher shifts each letter by a fixed number of positions in the
-alphabet. Letters wrap around when they pass the end of the alphabet.
-
-Reference: https://en.wikipedia.org/wiki/Caesar_cipher
-
-Complexity:
-    Time:  O(n) where n is the length of the input string
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

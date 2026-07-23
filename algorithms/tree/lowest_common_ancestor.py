@@ -1,16 +1,3 @@
-"""
-Lowest Common Ancestor
-
-Given a binary tree, find the lowest common ancestor (LCA) of two given nodes.
-The LCA is the lowest node that has both nodes as descendants (a node can be a
-descendant of itself).
-
-Reference: https://en.wikipedia.org/wiki/Lowest_common_ancestor
-
-Complexity:
-    Time:  O(n)
-    Space: O(n) due to recursion stack
-"""
 
 from __future__ import annotations
 

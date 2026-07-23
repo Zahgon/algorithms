@@ -1,15 +1,3 @@
-"""
-Word Pattern
-
-Given a pattern and a string, determine if the string follows the same
-pattern via a bijection between pattern letters and words.
-
-Reference: https://leetcode.com/problems/word-pattern/description/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

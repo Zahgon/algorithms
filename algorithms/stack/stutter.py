@@ -1,15 +1,3 @@
-"""
-Stutter
-
-Replace every value in a stack with two occurrences of that value.
-Two approaches: one using an auxiliary stack, one using an auxiliary queue.
-
-Reference: https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

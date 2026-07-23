@@ -1,16 +1,3 @@
-"""
-Radix Sort
-
-Radix sort processes digits from least significant to most significant,
-distributing elements into buckets for each digit and collecting them
-back in order.
-
-Reference: https://en.wikipedia.org/wiki/Radix_sort
-
-Complexity:
-    Time:  O(n * k) best / O(n * k) average / O(n * k) worst
-    Space: O(n + k)   where k is the number of digits in the largest value
-"""
 
 from __future__ import annotations
 

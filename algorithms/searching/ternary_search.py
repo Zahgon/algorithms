@@ -1,16 +1,3 @@
-"""
-Ternary Search
-
-Search for a target value in a sorted array by dividing the search range into
-three equal parts instead of two.  At each step two midpoints are computed and
-the search range is narrowed to one third.
-
-Reference: https://en.wikipedia.org/wiki/Ternary_search
-
-Complexity:
-    Time:  O(1) best / O(log3 n) average / O(log3 n) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

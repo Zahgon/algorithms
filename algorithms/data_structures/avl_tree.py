@@ -1,15 +1,10 @@
-"""Imports TreeNodes"""
 
 from algorithms.common.tree_node import TreeNode
 
 
 class AvlTree:
-    """
-    An avl tree.
-    """
 
     def __init__(self):
-        # Root node of the tree.
         self.node = None
         self.height = -1
         self.balance = 0
@@ -18,7 +13,6 @@ class AvlTree:
         """
         Insert new key into node
         """
-        # Create new node
         node = TreeNode(key)
         if not self.node:
             self.node = node
@@ -112,15 +106,4 @@ class AvlTree:
         new_root.left.node = old_root
 
     def in_order_traverse(self):
-        """
-        In-order traversal of the tree
-        """
-        result = []
-
-        if not self.node:
-            return result
-
-        result.extend(self.node.left.in_order_traverse())
-        result.append(self.node.val)
-        result.extend(self.node.right.in_order_traverse())
-        return result
+        pass

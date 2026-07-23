@@ -1,18 +1,3 @@
-"""
-Next Greatest Letter
-
-Given a sorted list of lowercase letters and a target letter, find the
-smallest letter in the list that is larger than the target. Letters wrap
-around, so if the target is greater than or equal to the last letter the
-answer is the first letter.
-
-Reference: https://leetcode.com/problems/find-smallest-letter-greater-than-target/description/
-
-Complexity:
-    next_greatest_letter        -- O(log n) time, O(1) space  (bisect)
-    next_greatest_letter_v1     -- O(log n) time, O(1) space  (manual binary search)
-    next_greatest_letter_v2     -- O(n) time, O(1) space      (brute force)
-"""
 
 from __future__ import annotations
 

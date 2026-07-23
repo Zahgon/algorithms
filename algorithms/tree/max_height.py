@@ -1,15 +1,3 @@
-"""
-Maximum Depth of Binary Tree
-
-Given a binary tree, find its maximum depth. The maximum depth is the number
-of nodes along the longest path from the root down to the farthest leaf.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

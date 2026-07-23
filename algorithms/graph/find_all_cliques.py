@@ -1,15 +1,3 @@
-"""
-Find All Cliques (Bron-Kerbosch)
-
-Finds every maximal clique in an undirected graph.
-
-Reference: Bron, Coen; Kerbosch, Joep (1973), "Algorithm 457: finding all
-    cliques of an undirected graph", Communications of the ACM.
-
-Complexity:
-    Time:  O(3^(V/3)) worst case
-    Space: O(V)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Palindrome Linked List
-
-Determine whether a singly linked list is a palindrome. Three approaches are
-provided: reverse-half, stack-based, and dictionary-based.
-
-Reference: https://leetcode.com/problems/palindrome-linked-list/
-
-Complexity (reverse-half):
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,16 +1,3 @@
-"""
-Binary Tree Maximum Path Sum
-
-Given a binary tree, find the maximum path sum. A path is any sequence of nodes
-from some starting node to any node in the tree along parent-child connections.
-The path must contain at least one node.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(n)
-    Space: O(n) due to recursion stack
-"""
 
 from __future__ import annotations
 

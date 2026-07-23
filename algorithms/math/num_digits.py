@@ -1,15 +1,3 @@
-"""
-Number of Digits
-
-Count the number of digits in an integer using logarithmic computation
-for O(1) time complexity.
-
-Reference: https://en.wikipedia.org/wiki/Logarithm
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

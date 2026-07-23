@@ -1,6 +1,3 @@
-"""
-Time complexity : O(n)
-"""
 
 
 class Node:

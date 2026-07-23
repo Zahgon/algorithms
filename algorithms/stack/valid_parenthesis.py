@@ -1,15 +1,3 @@
-"""
-Valid Parentheses
-
-Determine if a string containing only '(', ')', '{', '}', '[' and ']'
-has valid (properly closed and nested) brackets.
-
-Reference: https://leetcode.com/problems/valid-parentheses/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

@@ -1,19 +1,3 @@
-"""
-Combination Sum IV
-
-Given an array of distinct positive integers and a target, find the number
-of possible combinations (order matters) that add up to the target.
-
-Reference: https://leetcode.com/problems/combination-sum-iv/
-
-Complexity:
-    combination_sum_topdown:
-        Time:  O(target * n)
-        Space: O(target)
-    combination_sum_bottom_up:
-        Time:  O(target * n)
-        Space: O(target)
-"""
 
 from __future__ import annotations
 

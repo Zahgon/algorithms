@@ -1,15 +1,3 @@
-"""
-Anagram Checker
-
-Given two strings, determine if they are anagrams of each other (i.e. one
-can be rearranged to form the other).
-
-Reference: https://en.wikipedia.org/wiki/Anagram
-
-Complexity:
-    Time:  O(n) where n is the length of the strings
-    Space: O(1) fixed 26-character alphabet
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Flip Bit Longest Sequence
-
-Given an integer, find the length of the longest sequence of 1-bits you
-can create by flipping exactly one 0-bit to a 1-bit.
-
-Reference: https://en.wikipedia.org/wiki/Bit_manipulation
-
-Complexity:
-    Time:  O(b) where b is the number of bits in the integer
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

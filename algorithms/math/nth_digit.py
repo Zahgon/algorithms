@@ -1,15 +1,3 @@
-"""
-Find the Nth Digit
-
-Find the nth digit in the infinite sequence 1, 2, 3, ..., 9, 10, 11, 12, ...
-by determining which number contains it and extracting the specific digit.
-
-Reference: https://en.wikipedia.org/wiki/Positional_notation
-
-Complexity:
-    Time:  O(log n)
-    Space: O(log n) for string conversion
-"""
 
 from __future__ import annotations
 

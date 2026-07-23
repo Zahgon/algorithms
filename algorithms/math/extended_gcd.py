@@ -1,15 +1,3 @@
-"""
-Extended Euclidean Algorithm
-
-Find coefficients s and t (Bezout's identity) such that:
-num1 * s + num2 * t = gcd(num1, num2).
-
-Reference: https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm
-
-Complexity:
-    Time:  O(log(min(num1, num2)))
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

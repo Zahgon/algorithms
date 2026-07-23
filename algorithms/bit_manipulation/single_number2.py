@@ -1,16 +1,3 @@
-"""
-Single Number 2
-
-Given an array of integers where every element appears three times except
-for one (which appears exactly once), find that unique element using
-constant space and linear time.
-
-Reference: https://en.wikipedia.org/wiki/Exclusive_or
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

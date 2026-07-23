@@ -1,15 +1,3 @@
-"""
-Binary Exponentiation
-
-Compute a^n efficiently using binary exponentiation (exponentiation by
-squaring), with optional modular arithmetic.
-
-Reference: https://en.wikipedia.org/wiki/Exponentiation_by_squaring
-
-Complexity:
-    Time:  O(log n)
-    Space: O(1) iterative, O(log n) recursive
-"""
 
 from __future__ import annotations
 

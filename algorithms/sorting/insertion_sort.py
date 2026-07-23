@@ -1,15 +1,3 @@
-"""
-Insertion Sort
-
-Insertion sort builds the sorted list one element at a time by repeatedly
-picking the next element and inserting it into its correct position.
-
-Reference: https://en.wikipedia.org/wiki/Insertion_sort
-
-Complexity:
-    Time:  O(n) best / O(n^2) average / O(n^2) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

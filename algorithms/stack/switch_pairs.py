@@ -1,16 +1,3 @@
-"""
-Switch Pairs
-
-Switch successive pairs of values in a stack starting from the bottom.
-If there is an odd number of values, the top element is not moved.
-Two approaches: one using an auxiliary stack, one using an auxiliary queue.
-
-Reference: https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

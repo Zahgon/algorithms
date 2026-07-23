@@ -1,15 +1,3 @@
-"""
-Two Sum
-
-Given an array of integers and a target sum, return the indices of the two
-numbers that add up to the target.
-
-Reference: https://leetcode.com/problems/two-sum/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

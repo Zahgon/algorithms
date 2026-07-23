@@ -1,13 +1,3 @@
-"""Exponential search — locate an element in a sorted array.
-
-First finds a range where the target may lie by doubling the index,
-then performs binary search within that range. Useful when the target
-is near the beginning of a large or unbounded list.
-
-Time: O(log i) where i is the index of the target.
-
-Inspired by PR #867 (yuviii99).
-"""
 
 from __future__ import annotations
 

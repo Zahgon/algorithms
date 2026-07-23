@@ -1,15 +1,3 @@
-"""
-Krishnamurthy Number
-
-A Krishnamurthy number is a number whose sum of the factorials of its digits
-equals the number itself (e.g., 145 = 1! + 4! + 5!).
-
-Reference: https://en.wikipedia.org/wiki/Factorion
-
-Complexity:
-    Time:  O(d * m) where d is number of digits and m is max digit value
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

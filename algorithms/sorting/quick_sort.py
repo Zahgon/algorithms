@@ -1,15 +1,3 @@
-"""
-Quick Sort
-
-Quick sort selects a pivot element, partitions the array around the
-pivot, and recursively sorts the two partitions.
-
-Reference: https://en.wikipedia.org/wiki/Quicksort
-
-Complexity:
-    Time:  O(n log n) best / O(n log n) average / O(n^2) worst
-    Space: O(log n)
-"""
 
 from __future__ import annotations
 

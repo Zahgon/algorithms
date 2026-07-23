@@ -1,16 +1,3 @@
-"""
-Matrix Exponentiation
-
-Compute the n-th power of a square matrix using repeated squaring
-(exponentiation by squaring). Useful for computing Fibonacci numbers,
-linear recurrences, and graph path counting.
-
-Reference: https://en.wikipedia.org/wiki/Exponentiation_by_squaring
-
-Complexity:
-    Time:  O(d^3 * log n)  where d is the matrix dimension
-    Space: O(d^2)
-"""
 
 from __future__ import annotations
 

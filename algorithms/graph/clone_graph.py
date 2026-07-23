@@ -1,15 +1,3 @@
-"""
-Clone an Undirected Graph
-
-Each node contains a label and a list of its neighbours.  Three strategies
-are provided: BFS-based, iterative DFS, and recursive DFS.
-
-Reference: https://leetcode.com/problems/clone-graph/
-
-Complexity:
-    Time:  O(V + E)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 
@@ -17,7 +5,6 @@ import collections
 
 
 class UndirectedGraphNode:
-    """A node in an undirected graph."""
 
     def __init__(self, label: int) -> None:
         self.label = label

@@ -1,15 +1,3 @@
-"""
-Copy List with Random Pointer
-
-Given a linked list where each node contains an additional random pointer that
-could point to any node in the list or null, return a deep copy of the list.
-
-Reference: https://leetcode.com/problems/copy-list-with-random-pointer/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 
@@ -17,7 +5,6 @@ from collections import defaultdict
 
 
 class RandomListNode:
-    """Node with next and random pointers for deep-copy problem."""
 
     def __init__(self, label: int) -> None:
         self.label = label

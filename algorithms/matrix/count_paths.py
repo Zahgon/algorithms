@@ -1,16 +1,3 @@
-"""
-Count Paths
-
-Count the number of unique paths from the top-left corner to the
-bottom-right corner of an m x n grid. Movement is restricted to
-right or down only. Uses dynamic programming.
-
-Reference: https://leetcode.com/problems/unique-paths/
-
-Complexity:
-    Time:  O(m * n)
-    Space: O(m * n)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Is Anagram
-
-Determine whether two strings are anagrams of each other by comparing
-character frequency maps.
-
-Reference: https://leetcode.com/problems/valid-anagram/description/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

@@ -1,6 +1,3 @@
-"""
-Time complexity : O(n)
-"""
 
 
 class Node:
@@ -29,7 +26,6 @@ def postorder(root):
     return res
 
 
-# Recursive Implementation
 def postorder_rec(root, res=None):
     if root is None:
         return []

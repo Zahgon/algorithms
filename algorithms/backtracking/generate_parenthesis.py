@@ -1,15 +1,3 @@
-"""
-Generate Parentheses
-
-Given n pairs of parentheses, generate all combinations of well-formed
-parentheses.
-
-Reference: https://leetcode.com/problems/generate-parentheses/
-
-Complexity:
-    Time:  O(4^n / sqrt(n)) — the n-th Catalan number
-    Space: O(n) recursion depth
-"""
 
 from __future__ import annotations
 

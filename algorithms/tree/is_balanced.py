@@ -1,15 +1,3 @@
-"""
-Balanced Binary Tree
-
-Determines whether a binary tree is height-balanced, meaning the depth of the
-left and right subtrees of every node differ by at most one.
-
-Reference: https://en.wikipedia.org/wiki/AVL_tree
-
-Complexity:
-    Time:  O(n)
-    Space: O(n) due to recursion stack
-"""
 
 from __future__ import annotations
 

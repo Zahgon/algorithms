@@ -1,14 +1,3 @@
-"""
-Check Bipartite Graph
-
-Determine whether an undirected graph is bipartite using BFS colouring.
-
-Reference: https://en.wikipedia.org/wiki/Bipartite_graph
-
-Complexity:
-    Time:  O(V^2)  (adjacency-matrix representation)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 

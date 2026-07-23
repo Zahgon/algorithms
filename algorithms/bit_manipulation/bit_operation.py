@@ -1,15 +1,3 @@
-"""
-Fundamental Bit Operations
-
-Basic bit manipulation operations: get, set, clear, and update individual
-bits at a specific position in an integer.
-
-Reference: https://en.wikipedia.org/wiki/Bit_manipulation
-
-Complexity:
-    Time:  O(1) for all operations
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Bytes-Integer Conversion
-
-Convert between Python integers and raw byte sequences in both big-endian
-and little-endian byte orders.
-
-Reference: https://en.wikipedia.org/wiki/Endianness
-
-Complexity:
-    Time:  O(b) where b is the number of bytes in the representation
-    Space: O(b)
-"""
 
 from __future__ import annotations
 

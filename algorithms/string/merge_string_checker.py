@@ -1,15 +1,3 @@
-"""
-Merge String Checker
-
-Determine if a given string can be formed by interleaving two other strings,
-preserving the character order from each part.
-
-Reference: https://leetcode.com/problems/interleaving-string/
-
-Complexity:
-    Time:  O(2^n) worst case for recursive, similar for iterative
-    Space: O(n) for recursion depth / stack
-"""
 
 from __future__ import annotations
 

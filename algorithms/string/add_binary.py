@@ -1,14 +1,3 @@
-"""
-Add Binary
-
-Given two binary strings, return their sum as a binary string.
-
-Reference: https://leetcode.com/problems/add-binary/
-
-Complexity:
-    Time:  O(max(m, n)) where m, n are lengths of the two strings
-    Space: O(max(m, n))
-"""
 
 from __future__ import annotations
 

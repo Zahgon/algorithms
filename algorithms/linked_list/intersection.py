@@ -1,15 +1,3 @@
-"""
-Intersection of Two Linked Lists
-
-Given two singly linked lists that converge at some node, find and return the
-intersecting node. The node identity (not value) is the unique identifier.
-
-Reference: https://leetcode.com/problems/intersection-of-two-linked-lists/
-
-Complexity:
-    Time:  O(m + n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

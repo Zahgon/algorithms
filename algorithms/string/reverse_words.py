@@ -1,15 +1,3 @@
-"""
-Reverse Words in a String
-
-Given a string, reverse the order of words. Leading and trailing spaces
-are trimmed and words are separated by single spaces.
-
-Reference: https://leetcode.com/problems/reverse-words-in-a-string/
-
-Complexity:
-    Time:  O(n) where n is the length of the string
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

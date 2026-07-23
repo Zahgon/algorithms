@@ -1,11 +1,3 @@
-"""Minimax — game-tree search with alpha-beta pruning.
-
-The minimax algorithm finds the optimal move for a two-player zero-sum
-game. Alpha-beta pruning reduces the search space by eliminating branches
-that cannot influence the final decision.
-
-Inspired by PR #860 (DD2480-group16).
-"""
 
 from __future__ import annotations
 

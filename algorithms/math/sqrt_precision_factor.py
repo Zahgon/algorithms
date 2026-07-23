@@ -1,15 +1,3 @@
-"""
-Square Root by Newton's Method
-
-Compute the square root of a positive number using Newton's method
-(Babylonian method) with a configurable precision factor.
-
-Reference: https://en.wikipedia.org/wiki/Newton%27s_method#Square_root
-
-Complexity:
-    Time:  O(log(1/epsilon)) iterations for convergence
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

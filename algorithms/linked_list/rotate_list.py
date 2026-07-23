@@ -1,15 +1,3 @@
-"""
-Rotate List
-
-Given a linked list, rotate the list to the right by k places, where k is
-non-negative.
-
-Reference: https://leetcode.com/problems/rotate-list/
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

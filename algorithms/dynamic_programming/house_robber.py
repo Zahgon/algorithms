@@ -1,15 +1,3 @@
-"""
-House Robber
-
-Determine the maximum amount of money that can be robbed from a row of
-houses without robbing two adjacent houses.
-
-Reference: https://leetcode.com/problems/house-robber/
-
-Complexity:
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

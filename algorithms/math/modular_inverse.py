@@ -1,15 +1,3 @@
-"""
-Modular Multiplicative Inverse
-
-Find x such that a * x = 1 (mod m) using the Extended Euclidean Algorithm.
-Requires a and m to be coprime.
-
-Reference: https://en.wikipedia.org/wiki/Modular_multiplicative_inverse
-
-Complexity:
-    Time:  O(log(min(a, m)))
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

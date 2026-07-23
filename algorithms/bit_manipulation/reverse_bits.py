@@ -1,14 +1,3 @@
-"""
-Reverse Bits
-
-Reverse the bits of a 32-bit unsigned integer.
-
-Reference: https://en.wikipedia.org/wiki/Bit_reversal
-
-Complexity:
-    Time:  O(1) -- always iterates exactly 32 times
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

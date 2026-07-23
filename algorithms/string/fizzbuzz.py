@@ -1,15 +1,3 @@
-"""
-FizzBuzz
-
-Return an array of numbers from 1 to N, replacing multiples of 3 with 'Fizz',
-multiples of 5 with 'Buzz', and multiples of both with 'FizzBuzz'.
-
-Reference: https://en.wikipedia.org/wiki/Fizz_buzz
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

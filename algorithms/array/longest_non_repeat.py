@@ -1,15 +1,3 @@
-"""
-Longest Substring Without Repeating Characters
-
-Given a string, find the length of the longest substring without repeating
-characters. Multiple algorithm variants are provided.
-
-Reference: https://leetcode.com/problems/longest-substring-without-repeating-characters/
-
-Complexity:
-    Time:  O(n) for all variants
-    Space: O(min(n, m)) where m is the charset size
-"""
 
 from __future__ import annotations
 
@@ -125,25 +113,4 @@ def get_longest_non_repeat_v2(string: str) -> tuple[int, str]:
 
 
 def get_longest_non_repeat_v3(string: str) -> tuple[int, str]:
-    """Find the longest substring without repeating characters using sliding window.
-
-    Args:
-        string: Input string to search.
-
-    Returns:
-        A tuple of (length, substring) for the longest non-repeating substring.
-
-    Examples:
-        >>> get_longest_non_repeat_v3("abcabcbb")
-        (3, 'abc')
-    """
-    longest_substring = ""
-    seen = set()
-    start_index = 0
-    for i in range(len(string)):
-        while string[i] in seen:
-            seen.remove(string[start_index])
-            start_index += 1
-        seen.add(string[i])
-        longest_substring = max(longest_substring, string[start_index : i + 1], key=len)
-    return len(longest_substring), longest_substring
+    pass

@@ -1,16 +1,3 @@
-"""
-Path Sum
-
-Given a binary tree and a target sum, determine if the tree has a root-to-leaf
-path such that adding up all values along the path equals the given sum.
-Provides recursive, DFS, and BFS solutions.
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

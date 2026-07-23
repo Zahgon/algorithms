@@ -1,15 +1,3 @@
-"""
-Matrix Multiplication
-
-Multiply two compatible matrices and return their product. The number of
-columns in the multiplicand must equal the number of rows in the multiplier.
-
-Reference: https://en.wikipedia.org/wiki/Matrix_multiplication
-
-Complexity:
-    Time:  O(m * n * p)  for (m x n) * (n x p)
-    Space: O(m * p)
-"""
 
 from __future__ import annotations
 

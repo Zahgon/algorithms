@@ -1,15 +1,3 @@
-"""
-Topological Sort (Kahn's Algorithm / BFS)
-
-Computes a topological ordering of a directed acyclic graph.  Raises
-ValueError when a cycle is detected.
-
-Reference: https://en.wikipedia.org/wiki/Topological_sorting#Kahn's_algorithm
-
-Complexity:
-    Time:  O(V + E)
-    Space: O(V + E)
-"""
 
 from __future__ import annotations
 

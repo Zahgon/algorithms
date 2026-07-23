@@ -1,15 +1,3 @@
-"""
-Merge Sort
-
-Merge sort divides the array in half, recursively sorts each half, and
-then merges the two sorted halves back together.
-
-Reference: https://en.wikipedia.org/wiki/Merge_sort
-
-Complexity:
-    Time:  O(n log n) best / O(n log n) average / O(n log n) worst
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

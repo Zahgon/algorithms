@@ -1,15 +1,3 @@
-"""
-Longest Palindromic Substring
-
-Find the length of the longest palindromic substring using dynamic
-programming with two rolling arrays.
-
-Reference: https://en.wikipedia.org/wiki/Longest_palindromic_substring
-
-Complexity:
-    Time:  O(n^2)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

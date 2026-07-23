@@ -1,15 +1,3 @@
-"""
-Combinations (nCr)
-
-Calculate the number of ways to choose r items from n items (binomial
-coefficient) using recursive and memoized approaches.
-
-Reference: https://en.wikipedia.org/wiki/Combination
-
-Complexity:
-    Time:  O(2^n) naive recursive, O(n*r) memoized
-    Space: O(n) recursive stack, O(n*r) memoized
-"""
 
 from __future__ import annotations
 

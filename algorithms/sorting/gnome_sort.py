@@ -1,16 +1,3 @@
-"""
-Gnome Sort
-
-Gnome sort moves an element toward the front of the list until it finds
-an element that is smaller or equal, then steps forward again.  It is
-similar to insertion sort but uses swaps instead of shifts.
-
-Reference: https://en.wikipedia.org/wiki/Gnome_sort
-
-Complexity:
-    Time:  O(n) best / O(n^2) average / O(n^2) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

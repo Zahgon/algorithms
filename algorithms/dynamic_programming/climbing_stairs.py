@@ -1,19 +1,3 @@
-"""
-Climbing Stairs
-
-Count the number of distinct ways to climb a staircase of n steps,
-where each move is either 1 or 2 steps.
-
-Reference: https://leetcode.com/problems/climbing-stairs/
-
-Complexity:
-    climb_stairs:
-        Time:  O(n)
-        Space: O(n)
-    climb_stairs_optimized:
-        Time:  O(n)
-        Space: O(1)
-"""
 
 from __future__ import annotations
 

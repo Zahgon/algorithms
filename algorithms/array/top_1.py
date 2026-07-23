@@ -1,15 +1,3 @@
-"""
-Top 1 (Mode)
-
-Find the most frequently occurring value(s) in an array. When multiple
-values share the highest frequency, all are returned.
-
-Reference: https://en.wikipedia.org/wiki/Mode_(statistics)
-
-Complexity:
-    Time:  O(n)
-    Space: O(n)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Subsets
-
-Given a set of distinct integers, return all possible subsets (the power
-set). The solution set must not contain duplicate subsets.
-
-Reference: https://en.wikipedia.org/wiki/Power_set
-
-Complexity:
-    Time:  O(2^n) where n is the number of elements
-    Space: O(2^n) to store all subsets
-"""
 
 from __future__ import annotations
 

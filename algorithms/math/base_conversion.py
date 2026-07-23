@@ -1,15 +1,3 @@
-"""
-Integer Base Conversion
-
-Convert integers between arbitrary bases (2-36). Supports conversion from
-integer to string representation in a given base, and vice versa.
-
-Reference: https://en.wikipedia.org/wiki/Positional_notation
-
-Complexity:
-    Time:  O(log_base(num)) for both directions
-    Space: O(log_base(num))
-"""
 
 from __future__ import annotations
 

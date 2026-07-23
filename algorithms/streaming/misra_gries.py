@@ -1,16 +1,3 @@
-"""
-Misra-Gries Frequency Estimation
-
-Given a list of items and a value k, returns every item that appears at least
-n/k times, where n is the length of the list. Defaults to k=2 (majority
-problem).
-
-Reference: https://en.wikipedia.org/wiki/Misra%E2%80%93Gries_summary
-
-Complexity:
-    Time:  O(n * k)
-    Space: O(k)
-"""
 
 from __future__ import annotations
 

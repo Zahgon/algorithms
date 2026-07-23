@@ -1,16 +1,3 @@
-"""
-Goldbach's Conjecture
-
-Every even integer greater than 2 can be expressed as the sum of two primes.
-This module provides a function to find such a pair of primes and a helper
-to verify the conjecture over a range.
-
-Reference: https://en.wikipedia.org/wiki/Goldbach%27s_conjecture
-
-Complexity:
-    Time:  O(n * sqrt(n))  per call (sieve could be used for batch queries)
-    Space: O(1) per call
-"""
 
 from __future__ import annotations
 
@@ -68,7 +55,6 @@ def goldbach(n: int) -> tuple[int, int]:
         if _is_prime(i) and _is_prime(n - i):
             return (i, n - i)
 
-    # Should never be reached if Goldbach's conjecture holds
     msg = f"no prime pair found for {n}"  # pragma: no cover
     raise RuntimeError(msg)  # pragma: no cover
 

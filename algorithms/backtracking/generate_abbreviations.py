@@ -1,15 +1,3 @@
-"""
-Generalized Abbreviations
-
-Given a word, return all possible generalized abbreviations. Each
-abbreviation replaces contiguous substrings with their lengths.
-
-Reference: https://leetcode.com/problems/generalized-abbreviation/
-
-Complexity:
-    Time:  O(2^n) where n is the length of the word
-    Space: O(n) recursion depth
-"""
 
 from __future__ import annotations
 

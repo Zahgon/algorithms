@@ -1,15 +1,3 @@
-"""
-Factor Combinations
-
-Given an integer n, return all possible combinations of its factors
-(excluding 1 and n itself in the factorisation).
-
-Reference: https://leetcode.com/problems/factor-combinations/
-
-Complexity:
-    Time:  O(n^(1/2) * log n)  (approximate, depends on factor density)
-    Space: O(log n)
-"""
 
 from __future__ import annotations
 

@@ -1,29 +1,8 @@
-"""
-Hash Table (Open Addressing)
-
-Hash map implementation using open addressing with linear probing
-for collision resolution. Includes a resizable variant that doubles
-capacity when the load factor reaches two-thirds.
-
-Reference: https://en.wikipedia.org/wiki/Open_addressing
-
-Complexity:
-    Time:  O(1) average for put/get/del, O(n) worst case
-    Space: O(n)
-"""
 
 from __future__ import annotations
 
 
 class HashTable:
-    """Hash table using open addressing with linear probing.
-
-    Examples:
-        >>> ht = HashTable(10)
-        >>> ht.put(1, 'one')
-        >>> ht.get(1)
-        'one'
-    """
 
     _empty = object()
     _deleted = object()
@@ -88,35 +67,10 @@ class HashTable:
                 return None
 
     def del_(self, key: int) -> None:
-        """Delete a key-value pair.
-
-        Args:
-            key: The key to delete.
-        """
-        initial_hash = hash_ = self.hash(key)
-        while True:
-            if self._keys[hash_] is self._empty:
-                return None
-            elif self._keys[hash_] == key:
-                self._keys[hash_] = self._deleted
-                self._values[hash_] = self._deleted
-                self._len -= 1
-                return
-
-            hash_ = self._rehash(hash_)
-            if initial_hash == hash_:
-                return None
+        pass
 
     def hash(self, key: int) -> int:
-        """Compute the hash index for a key.
-
-        Args:
-            key: The key to hash.
-
-        Returns:
-            Index into the internal array.
-        """
-        return key % self.size
+        pass
 
     def _rehash(self, old_hash: int) -> int:
         """Linear probing rehash.
@@ -143,14 +97,6 @@ class HashTable:
 
 
 class ResizableHashTable(HashTable):
-    """Hash table that automatically doubles in size when load exceeds 2/3.
-
-    Examples:
-        >>> rht = ResizableHashTable()
-        >>> rht.put(1, 'a')
-        >>> rht.get(1)
-        'a'
-    """
 
     MIN_SIZE = 8
 

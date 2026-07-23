@@ -1,16 +1,3 @@
-"""
-Comb Sort
-
-Comb sort improves on bubble sort by using a gap sequence that shrinks by
-a factor of approximately 1.3 on each pass, eliminating small values near
-the end of the list (known as "turtles") more quickly.
-
-Reference: https://en.wikipedia.org/wiki/Comb_sort
-
-Complexity:
-    Time:  O(n log n) best / O(n^2) average / O(n^2) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

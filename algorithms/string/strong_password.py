@@ -1,16 +1,3 @@
-"""
-Strong Password Checker
-
-Given a password string, determine the minimum number of characters that
-must be added to make it strong. A strong password has at least 6 characters,
-a digit, a lowercase letter, an uppercase letter, and a special character.
-
-Reference: https://www.hackerrank.com/challenges/strong-password/problem
-
-Complexity:
-    Time:  O(n) where n is the length of the password
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

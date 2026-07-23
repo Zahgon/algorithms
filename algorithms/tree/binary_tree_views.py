@@ -1,21 +1,3 @@
-"""
-Binary Tree Views
-
-Compute different "views" of a binary tree — the nodes visible when looking
-at the tree from a particular direction.
-
-- **Left view**: first node at each level (leftmost).
-- **Right view**: last node at each level (rightmost).
-- **Top view**: nodes visible when looking from above.
-- **Bottom view**: nodes visible when looking from below (last node at each
-  horizontal distance).
-
-Reference: https://en.wikipedia.org/wiki/Binary_tree
-
-Complexity (all views):
-    Time:  O(n)  — each node is visited once
-    Space: O(n)  — queue / dict storage
-"""
 
 from __future__ import annotations
 
@@ -108,7 +90,6 @@ def top_view(root: TreeNode | None) -> list[int]:
     """
     if root is None:
         return []
-    # Map: horizontal distance -> first node value seen (BFS ensures top-most)
     hd_map: dict[int, int] = {}
     queue: deque[tuple[TreeNode, int]] = deque([(root, 0)])
     while queue:

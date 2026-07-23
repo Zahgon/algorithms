@@ -1,15 +1,3 @@
-"""
-Missing Ranges
-
-Find the ranges of numbers that are missing between a given low and high
-bound, given a sorted array of integers.
-
-Reference: https://leetcode.com/problems/missing-ranges/
-
-Complexity:
-    Time:  O(n)
-    Space: O(n) for the result list
-"""
 
 from __future__ import annotations
 

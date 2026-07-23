@@ -1,15 +1,3 @@
-"""
-Edit Distance (Levenshtein Distance)
-
-Find the minimum number of insertions, deletions, and substitutions
-required to transform one word into another.
-
-Reference: https://en.wikipedia.org/wiki/Levenshtein_distance
-
-Complexity:
-    Time:  O(m * n)  where m, n are the lengths of the two words
-    Space: O(m * n)
-"""
 
 from __future__ import annotations
 

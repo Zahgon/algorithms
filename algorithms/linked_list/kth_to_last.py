@@ -1,15 +1,3 @@
-"""
-Kth to Last Element
-
-Find the kth to last element of a singly linked list. Three approaches are
-provided: eval-based, dictionary-based, and two-pointer iterative.
-
-Reference: https://en.wikipedia.org/wiki/Linked_list
-
-Complexity (two-pointer):
-    Time:  O(n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

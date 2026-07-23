@@ -1,15 +1,3 @@
-"""
-Greatest Common Divisor and Least Common Multiple
-
-Compute the GCD and LCM of two integers using Euclid's algorithm and
-a bitwise variant.
-
-Reference: https://en.wikipedia.org/wiki/Euclidean_algorithm
-
-Complexity:
-    Time:  O(log(min(a, b))) for gcd, O(log(min(a, b))) for lcm
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

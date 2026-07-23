@@ -1,17 +1,3 @@
-"""
-Generalized Binary Search
-
-Find the smallest value in a numeric range for which a monotonic boolean
-predicate evaluates to True.  Instead of searching for a specific value in
-an array, this version accepts an arbitrary predicate, allowing the same
-binary search logic to be reused across many problem domains.
-
-Reference: https://en.wikipedia.org/wiki/Binary_search_algorithm
-
-Complexity:
-    Time:  O(log n)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

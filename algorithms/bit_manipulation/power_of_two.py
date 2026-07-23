@@ -1,16 +1,3 @@
-"""
-Power of Two
-
-Determine whether a given integer is a power of two using bit manipulation.
-A power of two has exactly one set bit, so ``n & (n - 1)`` clears that bit
-and yields zero.
-
-Reference: https://en.wikipedia.org/wiki/Power_of_two
-
-Complexity:
-    Time:  O(1)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

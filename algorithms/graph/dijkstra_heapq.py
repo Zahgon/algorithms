@@ -1,18 +1,3 @@
-"""
-Dijkstra's Shortest-Path Algorithm (Heap-Optimised)
-
-Computes single-source shortest paths in a graph with non-negative edge
-weights using a min-heap (priority queue) for efficient vertex selection.
-
-This adjacency-list implementation is faster than the O(V²) matrix version
-for sparse graphs.
-
-Reference: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
-
-Complexity:
-    Time:  O((V + E) log V)  using a binary heap
-    Space: O(V + E)
-"""
 
 from __future__ import annotations
 
@@ -71,7 +56,6 @@ def dijkstra(
                 prev[v] = u
                 heapq.heappush(heap, (alt, v))
 
-    # Reconstruct path
     path: list[str] = []
     node: str | None = target if target else None
     if node and dist.get(node, float("inf")) < float("inf"):

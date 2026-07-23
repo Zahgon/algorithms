@@ -1,16 +1,3 @@
-"""
-2-SAT Satisfiability
-
-Given a formula in conjunctive normal form (2-CNF), finds an assignment of
-True/False values that satisfies all clauses, or reports that no solution
-exists.
-
-Reference: https://en.wikipedia.org/wiki/2-satisfiability
-
-Complexity:
-    Time:  O(V + E)
-    Space: O(V)
-"""
 
 from __future__ import annotations
 

@@ -1,15 +1,3 @@
-"""
-Count Binary Substrings
-
-Count the number of non-empty contiguous substrings that have the same number
-of 0s and 1s, where all 0s and all 1s are grouped consecutively.
-
-Reference: https://leetcode.com/problems/count-binary-substrings/
-
-Complexity:
-    Time:  O(n) where n is the length of the string
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

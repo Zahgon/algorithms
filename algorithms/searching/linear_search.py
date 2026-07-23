@@ -1,15 +1,3 @@
-"""
-Linear Search
-
-Search for a target value in an array by checking every element sequentially.
-The array does not need to be sorted.
-
-Reference: https://en.wikipedia.org/wiki/Linear_search
-
-Complexity:
-    Time:  O(1) best / O(n) average / O(n) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

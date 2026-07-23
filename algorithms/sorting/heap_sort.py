@@ -1,16 +1,3 @@
-"""
-Heap Sort
-
-Heap sort builds a heap from the data and repeatedly extracts the
-extreme element to produce a sorted array.  Two variants are provided:
-max-heap sort and min-heap sort.
-
-Reference: https://en.wikipedia.org/wiki/Heapsort
-
-Complexity:
-    Time:  O(n log n) best / O(n log n) average / O(n log n) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

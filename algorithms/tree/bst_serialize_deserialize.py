@@ -2,28 +2,8 @@ from algorithms.common.tree_node import TreeNode
 
 
 def serialize(root):
-    def build_string(node):
-        if node:
-            vals.append(str(node.val))
-            build_string(node.left)
-            build_string(node.right)
-        else:
-            vals.append("#")
-
-    vals = []
-    build_string(root)
-    return " ".join(vals)
+    pass
 
 
 def deserialize(data):
-    def build_tree():
-        val = next(vals)
-        if val == "#":
-            return None
-        node = TreeNode(int(val))
-        node.left = build_tree()
-        node.right = build_tree()
-        return node
-
-    vals = iter(data.split())
-    return build_tree()
+    pass

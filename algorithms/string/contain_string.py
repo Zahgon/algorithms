@@ -1,15 +1,3 @@
-"""
-Contain String (strStr)
-
-Return the index of the first occurrence of needle in haystack, or -1 if
-needle is not part of haystack.
-
-Reference: https://leetcode.com/problems/implement-strstr/
-
-Complexity:
-    Time:  O(n * m) worst case, where n = len(haystack), m = len(needle)
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

@@ -1,26 +1,8 @@
-"""
-Rabin-Karp String Search
-
-A string searching algorithm that uses hashing to find a pattern in text.
-Uses a rolling hash to efficiently compare the pattern hash with substrings.
-
-Reference: https://en.wikipedia.org/wiki/Rabin%E2%80%93Karp_algorithm
-
-Complexity:
-    Time:  O(n + m) average, O(n * m) worst case
-    Space: O(1)
-"""
 
 from __future__ import annotations
 
 
 class RollingHash:
-    """A rolling hash implementation for the Rabin-Karp algorithm.
-
-    Args:
-        text: The text to compute the hash over.
-        window_size: The size of the hash window.
-    """
 
     def __init__(self, text: str, window_size: int) -> None:
         self.text = text

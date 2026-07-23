@@ -1,15 +1,3 @@
-"""
-Selection Sort
-
-Selection sort repeatedly selects the smallest element from the unsorted
-portion and moves it to the end of the sorted portion.
-
-Reference: https://en.wikipedia.org/wiki/Selection_sort
-
-Complexity:
-    Time:  O(n^2) best / O(n^2) average / O(n^2) worst
-    Space: O(1)
-"""
 
 from __future__ import annotations
 

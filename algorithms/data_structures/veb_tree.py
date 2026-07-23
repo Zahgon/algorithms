@@ -1,33 +1,8 @@
-"""
-Van Emde Boas Tree (vEB Tree) / van Emde Boas priority queue
-
-Reference: https://en.wikipedia.org/wiki/Van_Emde_Boas_tree
-
-A van Emde Boas tree is a recursive data structure for storing integers
-from a fixed universe [0, u - 1], where u is a power of 2.
-
-Time complexity:
-    insert / delete / successor / member : O(log log u)
-    min / max                            : O(1)
-
-Space complexity:
-    O(u)
-"""
 
 import math
 
 
 class VEBTree:
-    """
-    Van Emde Boas tree supporting fast predecessor/successor queries.
-
-    Attributes:
-        u (int): Universe size (power of 2)
-        min (int | None): Minimum element in the tree
-        max (int | None): Maximum element in the tree
-        summary (VEBTree | None): Summary tree
-        cluster (list[VEBTree] | None): Array of clusters
-    """
 
     def __init__(self, universe_size):
         """
@@ -152,121 +127,16 @@ class VEBTree:
             self.max = x
 
     def member(self, x):
-        """
-        Check whether element x exists in the tree.
-
-        Args:
-            x (int): Element to check.
-
-        Returns:
-            bool: True if x exists, False otherwise.
-
-        Raises:
-            ValueError: If x is outside the universe.
-        """
-        self._validate_key(x)
-        if x == self.min or x == self.max:
-            return True
-        elif self.u == 2:
-            return False
-        else:
-            return self.cluster[self.high(x)].member(self.low(x))
+        pass
 
     def successor(self, x):
-        """
-        Return the smallest element greater than x in the tree.
-
-        Args:
-            x (int): Element to find successor for.
-
-        Returns:
-            int | None: Successor of x if exists, otherwise None.
-
-        Raises:
-            ValueError: If x is outside the universe.
-        """
-        self._validate_key(x)
-        if self.u == 2:
-            if x == 0 and self.max == 1:
-                return 1
-            return None
-
-        if self.min is not None and x < self.min:
-            return self.min
-
-        high = self.high(x)
-        low = self.low(x)
-
-        max_low = self.cluster[high].max
-
-        if max_low is not None and low < max_low:
-            offset = self.cluster[high].successor(low)
-            return self.index(high, offset)
-        else:
-            succ_cluster = self.summary.successor(high)
-            if succ_cluster is None:
-                return None
-            offset = self.cluster[succ_cluster].min
-            return self.index(succ_cluster, offset)
+        pass
 
     def delete(self, x):
-        """
-        Remove element x from the Van Emde Boas tree.
-
-        Args:
-            x (int): Element to delete.
-
-        Raises:
-            ValueError: If x is outside the universe.
-        """
-        self._validate_key(x)
-        if self.min == self.max:
-            self.min = self.max = None
-            return
-
-        if self.u == 2:
-            if x == 0:
-                self.min = 1
-            else:
-                self.min = 0
-            self.max = self.min
-            return
-
-        if x == self.min:
-            first_cluster = self.summary.min
-            x = self.index(first_cluster, self.cluster[first_cluster].min)
-            self.min = x
-
-        high = self.high(x)
-        low = self.low(x)
-        self.cluster[high].delete(low)
-
-        if self.cluster[high].min is None:
-            self.summary.delete(high)
-
-            if x == self.max:
-                summary_max = self.summary.max
-                if summary_max is None:
-                    self.max = self.min
-                else:
-                    self.max = self.index(summary_max, self.cluster[summary_max].max)
-        elif x == self.max:
-            self.max = self.index(high, self.cluster[high].max)
+        pass
 
     def minimum(self):
-        """
-        Get the minimum element in the tree.
-
-        Returns:
-            int | None: Minimum element, or None if tree is empty.
-        """
-        return self.min
+        pass
 
     def maximum(self):
-        """
-        Get the maximum element in the tree.
-
-        Returns:
-            int | None: Maximum element, or None if tree is empty.
-        """
-        return self.max
+        pass
